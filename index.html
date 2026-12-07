@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Onlinekursen för dig som renoverar och inreder ett äldre hus. Från ovisshet till färdig plan – med husets själ i behåll.">
+<title>Gårdsstyling – Renovera och inred ditt gamla hus med själ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF7F0;
+    --sand:#EFE6D6;
+    --sand-deep:#E4D7C1;
+    --clay:#B9552E;
+    --clay-dark:#9C4322;
+    --olive:#49513F;
+    --olive-deep:#373D2E;
+    --ink:#2C2821;
+    --ink-soft:#5B5447;
+    --ochre:#C79A46;
+    --line:rgba(44,40,33,.12);
+    --shadow:0 18px 50px -24px rgba(44,40,33,.45);
+    --radius:18px;
+    --maxw:1140px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Inter",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.65;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{font-family:"Fraunces",Georgia,serif;font-weight:500;line-height:1.1;letter-spacing:-.01em}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(20px,5vw,40px)}
+  .eyebrow{
+    font-family:"Inter",sans-serif;font-weight:600;font-size:.74rem;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--clay);
+  }
+  .btn{
+    display:inline-flex;align-items:center;gap:.5em;
+    font-weight:600;font-size:1rem;line-height:1;
+    padding:16px 28px;border-radius:999px;border:1.5px solid transparent;
+    text-decoration:none;cursor:pointer;transition:transform .15s ease,box-shadow .2s ease,background .2s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{background:var(--clay);color:#fff;box-shadow:0 10px 24px -10px var(--clay)}
+  .btn-primary:hover{background:var(--clay-dark);transform:translateY(-2px)}
+  .btn-ghost{background:transparent;border-color:var(--ink);color:var(--ink)}
+  .btn-ghost:hover{background:var(--ink);color:var(--cream)}
+  .btn-light{background:var(--cream);color:var(--ink)}
+  .btn-light:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(251,247,240,.82);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+  header.scrolled{border-color:var(--line);box-shadow:0 6px 24px -18px rgba(44,40,33,.5)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 0}
+  .brand{font-family:"Fraunces",serif;font-size:1.5rem;font-weight:600;letter-spacing:.01em;text-decoration:none;display:flex;align-items:center;gap:10px}
+  .brand .mark{width:30px;height:30px;border-radius:50%;background:
+     radial-gradient(circle at 50% 42%, var(--ochre) 0 22%, transparent 23%),
+     conic-gradient(from 0deg, var(--clay), var(--olive), var(--clay));
+     display:inline-block;position:relative}
+  .brand .mark::after{content:"";position:absolute;inset:4px;border-radius:50%;border:2px solid rgba(251,247,240,.85)}
+  nav ul{list-style:none;display:flex;gap:28px;align-items:center}
+  nav ul a{text-decoration:none;font-weight:500;font-size:.95rem;color:var(--ink-soft);transition:color .2s}
+  nav ul a:hover{color:var(--clay)}
+  .nav-cta{display:flex;align-items:center;gap:14px}
+  .nav-cta .btn{padding:12px 22px}
+  .menu-toggle{display:none;background:none;border:0;cursor:pointer;padding:8px}
+  .menu-toggle span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;transition:.25s}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:clamp(48px,7vw,96px) 0 clamp(56px,7vw,100px)}
+  .hero h1{font-size:clamp(2.5rem,5.4vw,4rem);margin:18px 0 20px}
+  .hero p.lead{font-size:1.2rem;color:var(--ink-soft);max-width:34ch;margin-bottom:32px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:28px}
+  .trust{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;font-size:.9rem;color:var(--ink-soft)}
+  .trust b{color:var(--ink)}
+  .stars{color:var(--ochre);letter-spacing:2px}
+  .hero-visual{position:relative;aspect-ratio:4/5;border-radius:26px;overflow:hidden;box-shadow:var(--shadow)}
+  .photo{
+    width:100%;height:100%;position:relative;
+    display:flex;align-items:flex-end;justify-content:flex-start;
+    color:rgba(255,255,255,.92);
+  }
+  .photo .cap{position:relative;z-index:2;font-size:.78rem;padding:14px 16px;background:linear-gradient(transparent,rgba(44,40,33,.55));width:100%;letter-spacing:.02em}
+  .ph-hero{background:
+    linear-gradient(145deg, rgba(55,61,46,.25), rgba(44,40,33,.55)),
+    linear-gradient(315deg, var(--clay) 0%, #caa25f 45%, var(--olive) 100%)}
+  .hero-visual .badge{
+    position:absolute;z-index:3;top:18px;left:18px;background:var(--cream);color:var(--ink);
+    border-radius:14px;padding:12px 16px;font-size:.82rem;font-weight:600;box-shadow:var(--shadow);line-height:1.3}
+  .hero-visual .badge span{display:block;font-family:"Fraunces",serif;font-size:1.4rem;color:var(--clay)}
+
+  /* generic section */
+  section{padding:clamp(56px,8vw,104px) 0}
+  .section-head{max-width:640px;margin:0 auto 52px;text-align:center}
+  .section-head.left{margin-left:0;text-align:left}
+  .section-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin:14px 0 14px}
+  .section-head p{color:var(--ink-soft);font-size:1.08rem}
+
+  .band-sand{background:var(--sand)}
+  .band-olive{background:var(--olive-deep);color:var(--cream)}
+  .band-olive .eyebrow{color:var(--ochre)}
+  .band-olive .section-head p{color:rgba(251,247,240,.8)}
+
+  /* pains */
+  .pain-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .pain{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
+  .band-sand .pain{background:#fff}
+  .pain .ic{font-size:1.5rem;margin-bottom:12px;display:block}
+  .pain h3{font-size:1.12rem;margin-bottom:8px;font-family:"Inter",sans-serif;font-weight:600}
+  .pain p{font-size:.96rem;color:var(--ink-soft)}
+
+  /* value split */
+  .split{display:grid;grid-template-columns:.95fr 1.05fr;gap:52px;align-items:center}
+  .split .photo-box{aspect-ratio:5/4;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+  .ph-value{background:linear-gradient(140deg,var(--olive),#7d8468 60%,var(--sand-deep))}
+  .split h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin:14px 0 18px}
+  .split p{color:var(--ink-soft);margin-bottom:16px}
+  .checks{list-style:none;display:grid;gap:12px;margin-top:22px}
+  .checks li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
+  .checks li::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;margin-top:2px;
+     background:var(--clay);
+     -webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='white' d='M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z'/></svg>") center/14px no-repeat;
+             mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='white' d='M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z'/></svg>") center/14px no-repeat}
+
+  /* curriculum */
+  .mods{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .mod{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;position:relative;transition:transform .2s,box-shadow .2s}
+  .mod:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .mod .num{font-family:"Fraunces",serif;font-size:1.05rem;color:var(--clay);font-weight:600;letter-spacing:.04em}
+  .mod h3{font-size:1.25rem;margin:10px 0 10px}
+  .mod p{color:var(--ink-soft);font-size:.98rem}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:step}
+  .step{text-align:center}
+  .step .circle{width:64px;height:64px;border-radius:50%;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;
+     font-family:"Fraunces",serif;font-size:1.6rem;background:var(--cream);color:var(--olive-deep);border:1.5px solid var(--ochre)}
+  .band-olive .step .circle{background:var(--olive);color:var(--cream);border-color:var(--ochre)}
+  .step h3{font-size:1.2rem;margin-bottom:8px}
+  .band-olive .step p{color:rgba(251,247,240,.82)}
+
+  /* testimonials */
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px}
+  .band-sand .quote{background:var(--cream)}
+  .quote .stars{display:block;margin-bottom:12px}
+  .quote blockquote{font-family:"Fraunces",serif;font-size:1.18rem;line-height:1.4;margin-bottom:16px}
+  .quote .who{display:flex;align-items:center;gap:12px;font-size:.9rem;color:var(--ink-soft)}
+  .quote .av{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--clay),var(--ochre));flex:none}
+  .quote .who b{color:var(--ink);font-weight:600}
+
+  /* pricing */
+  .pricing{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;max-width:860px;margin:0 auto}
+  .plan{background:var(--cream);border:1px solid var(--line);border-radius:22px;padding:34px 32px;position:relative;display:flex;flex-direction:column}
+  .plan.featured{border:2px solid var(--clay);box-shadow:var(--shadow)}
+  .plan .tag{position:absolute;top:-13px;left:32px;background:var(--clay);color:#fff;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:6px 14px;border-radius:999px}
+  .plan h3{font-size:1.4rem;margin-bottom:6px}
+  .plan .price{font-family:"Fraunces",serif;font-size:2.6rem;color:var(--ink);margin:10px 0 4px}
+  .plan .price small{font-size:1rem;color:var(--ink-soft);font-family:"Inter",sans-serif}
+  .plan .sub{color:var(--ink-soft);font-size:.95rem;margin-bottom:20px}
+  .plan .checks{margin:0 0 26px}
+  .plan .checks li{font-weight:400;font-size:.97rem}
+  .plan .btn{width:100%;justify-content:center;margin-top:auto}
+
+  /* FAQ */
+  .faq{max-width:760px;margin:0 auto}
+  .faq details{border-bottom:1px solid var(--line);padding:4px 0}
+  .faq summary{list-style:none;cursor:pointer;padding:20px 0;font-family:"Fraunces",serif;font-size:1.2rem;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary .pm{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--clay);position:relative;transition:.2s}
+  .faq summary .pm::before,.faq summary .pm::after{content:"";position:absolute;background:var(--clay);top:50%;left:50%;transform:translate(-50%,-50%)}
+  .faq summary .pm::before{width:12px;height:2px}
+  .faq summary .pm::after{width:2px;height:12px;transition:.2s}
+  .faq details[open] summary .pm::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
+  .faq details[open] summary .pm{background:var(--clay)}
+  .faq details[open] summary .pm::before{background:#fff}
+  .faq p{padding:0 0 22px;color:var(--ink-soft)}
+
+  /* final CTA */
+  .final{background:
+     radial-gradient(circle at 80% 20%, rgba(199,154,70,.25), transparent 55%),
+     var(--olive-deep);color:var(--cream);text-align:center;border-radius:28px;padding:clamp(48px,7vw,80px) 28px;margin:0 auto}
+  .final h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:16px}
+  .final p{color:rgba(251,247,240,.85);max-width:48ch;margin:0 auto 30px;font-size:1.1rem}
+
+  /* footer */
+  footer{background:var(--ink);color:rgba(251,247,240,.82);padding:64px 0 40px;font-size:.95rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:40px}
+  footer .brand{color:var(--cream);margin-bottom:14px}
+  footer h4{font-family:"Inter",sans-serif;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ochre);margin-bottom:16px}
+  footer a{color:rgba(251,247,240,.82);text-decoration:none}
+  footer a:hover{color:var(--cream)}
+  footer ul{list-style:none;display:grid;gap:10px}
+  .foot-bottom{border-top:1px solid rgba(251,247,240,.14);padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.84rem;color:rgba(251,247,240,.55)}
+  .draft-note{background:rgba(199,154,70,.16);border:1px solid rgba(199,154,70,.4);color:var(--cream);border-radius:12px;padding:10px 16px;font-size:.82rem;margin-bottom:28px}
+
+  @media(max-width:880px){
+    .hero-grid{grid-template-columns:1fr;gap:36px}
+    .hero-visual{aspect-ratio:3/2;max-height:420px}
+    .split{grid-template-columns:1fr;gap:32px}
+    .pain-grid{grid-template-columns:repeat(2,1fr)}
+    .mods{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr;gap:20px;max-width:420px;margin:0 auto}
+    .quotes{grid-template-columns:1fr}
+    .pricing{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    nav ul,.nav-cta .btn-ghost{display:none}
+    .menu-toggle{display:block}
+    nav.open ul{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--cream);padding:18px 24px;gap:16px;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+  }
+  @media(max-width:520px){
+    .pain-grid,.mods,.foot-grid{grid-template-columns:1fr}
+    .btn{width:100%;justify-content:center}
+    .hero-cta{flex-direction:column}
+  }
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#top" class="brand"><span class="mark"></span>Gårdsstyling</a>
+    <nav id="nav">
+      <ul>
+        <li><a href="#kursen">Kursen</a></li>
+        <li><a href="#sa-funkar">Så funkar det</a></li>
+        <li><a href="#om">Om oss</a></li>
+        <li><a href="#pris">Pris</a></li>
+        <li><a href="#faq">Vanliga frågor</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="#om" class="btn btn-ghost">Boka samtal</a>
+      <a href="#anmalan" class="btn btn-primary">Anmäl dig</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Meny"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">Onlinekurs för dig med ett äldre hus</span>
+      <h1>Ge ditt gamla hus nytt liv – utan att tappa dess själ.</h1>
+      <p class="lead">Steg för steg tar vi dig från ovisshet och spretiga Pinterest-tavlor till en genomtänkt plan du vågar följa. I din egen takt, med oss vid din sida.</p>
+      <div class="hero-cta">
+        <a href="#anmalan" class="btn btn-primary">Anmäl dig till kursen →</a>
+        <a href="#kursen" class="btn btn-ghost">Se vad du får</a>
+      </div>
+      <div class="trust">
+        <span class="stars">★★★★★</span>
+        <span><b>100+</b> renoverade hus</span>
+        <span><b>Sörmland &amp; Halland</b></span>
+        <span>Titta <b>när du vill</b></span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="badge">Nästa start<span>23 januari</span></div>
+      <div class="photo ph-hero"><span class="cap">Bild: ljust renoverat kök i ett sekelskifteshus</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PAIN -->
+<section class="band-sand" id="igen">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Känner du igen dig?</span>
+      <h2>Du älskar ditt hus – men vet inte var du ska börja.</h2>
+      <p>Ett gammalt hus är fullt av möjligheter. Och lika mycket tvivel. Det här hör vi varje vecka:</p>
+    </div>
+    <div class="pain-grid">
+      <div class="pain"><span class="ic">🧩</span><h3>Rummet blir aldrig klart</h3><p>Du börjar, tappar tråden och lever i ett halvfärdigt projekt år efter år.</p></div>
+      <div class="pain"><span class="ic">💸</span><h3>Budgeten drar iväg</h3><p>Val i fel ordning kostar dubbelt. Du vågar inte sätta spaden i marken.</p></div>
+      <div class="pain"><span class="ic">🎨</span><h3>Svårt att välja</h3><p>Färg, kök, golv, kakel – för många alternativ och ingen röd tråd.</p></div>
+      <div class="pain"><span class="ic">🏚️</span><h3>Rädd att förstöra själen</h3><p>Hur moderniserar du utan att sudda ut det som gör huset unikt?</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUE -->
+<section id="kursen">
+  <div class="wrap split">
+    <div class="photo-box"><div class="photo ph-value"><span class="cap">Bild: Åsa vid ritbordet med färgprover och planritning</span></div></div>
+    <div>
+      <span class="eyebrow">Kursen</span>
+      <h2>Från ovisshet till en färdig plan du vågar följa.</h2>
+      <p>Gårdsstyling-kursen är hela vår metod från ett hundratal projekt – samlad på ett ställe. Du lär dig tänka som en inredare och renoveringsplanerare, så att varje beslut bygger vidare på det förra i stället för att motarbeta det.</p>
+      <p>Resultatet är inte ett Pinterest-collage, utan en konkret plan för just ditt hus: ordning, budget, stil och material – med husets karaktär som utgångspunkt.</p>
+      <ul class="checks">
+        <li>En tydlig arbetsordning så du slipper dyra omtag</li>
+        <li>Din egen stil satt i ord – och en röd tråd genom hela huset</li>
+        <li>Mallar för budget, tidsplan och materialval</li>
+        <li>Trygghet att bevara det gamla och våga det nya</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CURRICULUM -->
+<section class="band-sand">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Det här ingår</span>
+      <h2>Sex moduler – i din egen takt</h2>
+      <p>Korta filmlektioner du tittar på när det passar, med en arbetsbok som tar dig från tanke till plan.</p>
+    </div>
+    <div class="mods">
+      <div class="mod"><div class="num">Modul 01</div><h3>Lär känna ditt hus</h3><p>Husets historia, stil och själ – det som allt annat ska vila på.</p></div>
+      <div class="mod"><div class="num">Modul 02</div><h3>Vision &amp; röd tråd</h3><p>Sätt ord på din stil och skapa en känsla som håller ihop hela hemmet.</p></div>
+      <div class="mod"><div class="num">Modul 03</div><h3>Rätt ordning</h3><p>Vad görs först? Planen som sparar både tid och pengar.</p></div>
+      <div class="mod"><div class="num">Modul 04</div><h3>Budget &amp; tidsplan</h3><p>Realistiska siffror och mallar så projektet inte drar iväg.</p></div>
+      <div class="mod"><div class="num">Modul 05</div><h3>Material &amp; färg</h3><p>Välj golv, kök, kakel och kulörer som åldras vackert.</p></div>
+      <div class="mod"><div class="num">Modul 06</div><h3>Inredning &amp; finish</h3><p>Möblering, ljus och detaljer som får huset att kännas färdigt.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section class="band-olive" id="sa-funkar">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Så går det till</span>
+      <h2>Enkelt att komma igång</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="circle">1</div><h3>Anmäl dig</h3><p>Du får direkt tillgång till kursportalen och din digitala arbetsbok.</p></div>
+      <div class="step"><div class="circle">2</div><h3>Följ modulerna</h3><p>Titta på lektionerna när du vill och jobba igenom ditt hus steg för steg.</p></div>
+      <div class="step"><div class="circle">3</div><h3>Sätt spaden i marken</h3><p>Du står med en färdig plan – och vågar börja på riktigt.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT / TRUST -->
+<section id="om">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Om oss</span>
+      <h2>Vi ger gamla hus nytt liv.</h2>
+      <p>Vi är Gårdsstyling – och vi lever och andas äldre hus. Under åren har vi varit med och utvecklat ett hundratal hem i Sörmland och Halland, från sekelskifteshus till gårdar och torp.</p>
+      <p>Kursen är vårt sätt att ge dig samma trygghet som våra kunder får på plats: en genomtänkt plan, en röd tråd och modet att bevara det gamla samtidigt som du gör huset till ditt.</p>
+      <p><strong>Vill du hellre prata först?</strong> Boka ett kostnadsfritt samtal så berättar vi om kursen och ditt hus.</p>
+      <div class="hero-cta" style="margin-top:22px">
+        <a href="#anmalan" class="btn btn-primary">Anmäl dig</a>
+        <a href="tel:0703393964" class="btn btn-ghost">Ring 0703-39 39 64</a>
+      </div>
+    </div>
+    <div class="photo-box" style="aspect-ratio:4/5"><div class="photo ph-hero"><span class="cap">Bild: grundarna framför ett renoverat hus</span></div></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="band-sand">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Det säger kursdeltagarna</span>
+      <h2>Hus som äntligen blev klara</h2>
+    </div>
+    <div class="quotes">
+      <div class="quote"><span class="stars">★★★★★</span><blockquote>"Äntligen en röd tråd. Vi slutade gissa och började faktiskt bli klara."</blockquote><div class="who"><span class="av"></span><span><b>Elin C.</b><br>Strängnäs</span></div></div>
+      <div class="quote"><span class="stars">★★★★★</span><blockquote>"Budgetmallen sparade oss tusenlappar. Vi gjorde saker i rätt ordning för första gången."</blockquote><div class="who"><span class="av"></span><span><b>Jonas &amp; Maria</b><br>Flen</span></div></div>
+      <div class="quote"><span class="stars">★★★★★</span><blockquote>"Jag vågade behålla det gamla och ändå göra huset till vårt. Precis vad jag behövde."</blockquote><div class="who"><span class="av"></span><span><b>Petra L.</b><br>Halmstad</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pris">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Anmälan</span>
+      <h2>Välj hur du vill gå kursen</h2>
+      <p>Samma metod – med eller utan live-träffar och personlig vägledning från oss.</p>
+    </div>
+    <div class="pricing" id="anmalan">
+      <div class="plan">
+        <h3>Kursen</h3>
+        <div class="price">1 995 kr</div>
+        <div class="sub">Gå i din egen takt, för alltid.</div>
+        <ul class="checks">
+          <li>Alla sex moduler med filmlektioner</li>
+          <li>Digital arbetsbok med alla mallar</li>
+          <li>Budget- och tidsplansmallar</li>
+          <li>Tillgång utan tidsgräns</li>
+        </ul>
+        <a href="#" class="btn btn-ghost">Anmäl dig</a>
+      </div>
+      <div class="plan featured">
+        <span class="tag">Populärast</span>
+        <h3>Kursen + live &amp; vägledning</h3>
+        <div class="price">4 995 kr</div>
+        <div class="sub">Kursen plus löpande live-stöd så du håller tempot och blir klar.</div>
+        <ul class="checks">
+          <li>Allt i Kursen</li>
+          <li><strong>Månatliga live-träffar i grupp</strong> (Zoom) – ställ frågor och håll tempo</li>
+          <li>Ett personligt planeringssamtal (45 min)</li>
+          <li>Feedback på din plan och dina materialval</li>
+          <li>Prioriterad hjälp via mejl</li>
+        </ul>
+        <a href="#" class="btn btn-primary">Anmäl dig</a>
+      </div>
+    </div>
+    <p style="text-align:center;color:var(--ink-soft);font-size:.9rem;margin-top:22px">14 dagars öppet köp · Delbetalning möjlig · Nästa start 23 januari</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="band-sand" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Vanliga frågor</span>
+      <h2>Bra att veta</h2>
+    </div>
+    <div class="faq">
+      <details open><summary>Måste jag vara mitt i en renovering?<span class="pm"></span></summary><p>Nej. Kursen passar lika bra om du precis köpt huset, drömmer om framtiden eller står mitt i ett projekt som kört fast. Du jobbar utifrån där du är.</p></details>
+      <details><summary>Hur lång tid tar kursen?<span class="pm"></span></summary><p>Du bestämmer själv. Lektionerna är korta och du har tillgången kvar, så du kan gå den på en helg eller sprida ut den över månader.</p></details>
+      <details><summary>Fungerar den för alla typer av hus?<span class="pm"></span></summary><p>Metoden är gjord för äldre hus – sekelskifte, torp, gårdar, 60-tal – men principerna fungerar för de flesta hem med karaktär.</p></details>
+      <details><summary>Vad är skillnaden mot att anlita er på plats?<span class="pm"></span></summary><p>Kursen ger dig vår metod till en bråkdel av priset. Vill du ha oss mer involverade finns alternativet med personlig vägledning – eller boka ett uppdrag direkt.</p></details>
+      <details><summary>Kan jag delbetala?<span class="pm"></span></summary><p>Ja, delbetalning erbjuds i kassan. Du har också 14 dagars öppet köp.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section>
+  <div class="wrap">
+    <div class="final">
+      <span class="eyebrow">Redo?</span>
+      <h2>Ge ditt hus nytt liv i år.</h2>
+      <p>Gå från spretiga idéer till en plan du vågar följa – med husets själ i behåll.</p>
+      <a href="#anmalan" class="btn btn-light">Anmäl dig till kursen →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="draft-note">Utkast – innehåll, moduler och priser är förslag och granskas av Gårdsstyling innan publicering.</div>
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="brand"><span class="mark"></span>Gårdsstyling</a>
+        <p style="max-width:34ch">Vi hjälper dig som renoverar och inreder ett äldre hus att utveckla dess potential.</p>
+      </div>
+      <div>
+        <h4>Kursen</h4>
+        <ul>
+          <li><a href="#kursen">Det här ingår</a></li>
+          <li><a href="#sa-funkar">Så funkar det</a></li>
+          <li><a href="#pris">Pris &amp; anmälan</a></li>
+          <li><a href="#faq">Vanliga frågor</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <ul>
+          <li><a href="tel:0703393964">0703-39 39 64</a></li>
+          <li><a href="mailto:info@gardsstyling.se">info@gardsstyling.se</a></li>
+          <li>Pungsunds Gård, Sörmland</li>
+          <li>Halmstad, Halland</li>
+          <li><a href="https://www.instagram.com/">Instagram</a> · <a href="https://www.pinterest.com/">Pinterest</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Gårdsstyling. Org.nr XXXXXX-XXXX.</span>
+      <span>Ett sidförslag framtaget av Head of Happiness.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // sticky header shadow
+  const header=document.getElementById('top');
+  const onScroll=()=>header.classList.toggle('scrolled',window.scrollY>10);
+  onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+  // mobile menu
+  const nav=document.getElementById('nav'),tog=document.getElementById('menuToggle');
+  tog.addEventListener('click',()=>nav.classList.toggle('open'));
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+  // single-open FAQ
+  const faq=document.querySelectorAll('.faq details');
+  faq.forEach(d=>d.addEventListener('toggle',()=>{if(d.open)faq.forEach(o=>{if(o!==d)o.open=false})}));
+</script>
+</body>
+</html>
