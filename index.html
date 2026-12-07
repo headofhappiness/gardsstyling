@@ -20,6 +20,8 @@
     --sage:#9AA183;
     --sage-dark:#848B6C;
     --ink:#403B32;
+    --sage-pale:#E7EBE1;
+    --sand:#F2E8D2;
     --text:#6E675C;
     --line:rgba(64,59,50,.14);
     --shadow:0 24px 60px -30px rgba(64,59,50,.5);
@@ -100,6 +102,9 @@
   .section-head p{color:var(--text);font-size:1.1rem}
 
   .band-cream2{background:var(--cream-2)}
+  .band-paper{background:var(--paper)}
+  .band-sand{background:var(--sand)}
+  .band-sage-pale{background:var(--sage-pale)}
   .band-sage{background:var(--sage);color:var(--paper)}
   .band-sage h2{color:var(--paper)}
   .band-ink{background:var(--ink);color:rgba(252,250,245,.85)}
@@ -264,7 +269,7 @@
 </header>
 
 <!-- HERO -->
-<section class="hero">
+<section class="hero band-paper">
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <span class="eyebrow">Onlinekurs i att renovera och inreda ditt äldre hus</span>
@@ -320,7 +325,7 @@
 </section>
 
 <!-- VALUE -->
-<section id="kursen">
+<section id="kursen" class="band-sand">
   <div class="wrap split">
     <div class="media"><img src="matsal.jpg" alt="Inredningsdetaljer i ett äldre hem"></div>
     <div>
@@ -339,7 +344,7 @@
 </section>
 
 <!-- MODULES -->
-<section class="band-cream2">
+<section class="band-sage-pale">
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Det här ingår</span>
@@ -389,7 +394,7 @@
 </section>
 
 <!-- ABOUT / FOUNDER -->
-<section id="om">
+<section id="om" class="band-paper">
   <div class="wrap split rev">
     <div class="media" style="aspect-ratio:4/5"><img src="kontoret.jpg" alt="Markus och Erika Forsbäck, grundare av Gårdsstyling"></div>
     <div>
@@ -407,7 +412,7 @@
 </section>
 
 <!-- GALLERY -->
-<section class="band-cream2" style="padding-top:clamp(50px,6vw,80px)">
+<section class="band-cream2" style="padding-top:clamp(50px,6vw,80px);background:var(--cream)">
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Från våra projekt</span>
@@ -426,7 +431,7 @@
 </section>
 
 <!-- TESTIMONIALS -->
-<section>
+<section class="band-sage-pale">
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Det säger kursdeltagarna</span>
@@ -464,7 +469,7 @@
 </section>
 
 <!-- PRICING -->
-<section class="band-cream2" id="pris">
+<section class="band-sand" id="pris">
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Anmälan</span>
