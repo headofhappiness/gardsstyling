@@ -105,6 +105,22 @@
   .mod .num{font-family:"Playfair Display",serif;font-style:italic;font-size:1.3rem;color:var(--gold-soft)}
   .mod h3{font-size:1.3rem;margin:8px 0 12px}
   .mod p{font-size:.98rem}
+  .mod .meta{margin-top:16px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+  .stat-strip{display:flex;flex-wrap:wrap;justify-content:center;gap:24px 56px;margin-top:52px;padding-top:44px;border-top:1px solid var(--line)}
+  .stat-strip .s{text-align:center}
+  .stat-strip .s b{display:block;font-family:"Playfair Display",serif;font-size:2.4rem;color:var(--gold);line-height:1;margin-bottom:6px}
+  .stat-strip .s span{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--text)}
+  .value-row{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:920px;margin:0 auto}
+  .value-card{background:rgba(252,250,245,.06);border:1px solid rgba(203,187,142,.3);border-radius:3px;padding:36px 34px}
+  .value-card .eyebrow{color:var(--gold-soft)}
+  .value-card .big{font-family:"Playfair Display",serif;font-size:2.1rem;color:var(--paper);margin:10px 0 14px}
+  .value-card p{color:rgba(252,250,245,.8);font-size:.97rem}
+  .pricing.single{grid-template-columns:1.15fr .85fr;align-items:center}
+  .plan .guarantee{margin-top:20px;text-align:center;font-size:.84rem;color:var(--text)}
+  .call-note{padding:14px 10px}
+  .call-note h3{font-size:1.55rem;margin:12px 0 12px;color:var(--ink)}
+  .call-note p{margin-bottom:24px}
+  @media(max-width:900px){.value-row{grid-template-columns:1fr}.pricing.single{grid-template-columns:1fr}}
 
   /* steps */
   .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;max-width:960px;margin:0 auto}
@@ -275,15 +291,21 @@
     <div class="section-head">
       <span class="eyebrow">Det här ingår</span>
       <h2>Sex moduler – i din egen takt</h2>
-      <p>Korta filmlektioner du tittar på när det passar, med en arbetsbok som tar dig från tanke till färdig plan.</p>
+      <p>Se precis vad du får innan du bestämmer dig – inga överraskningar. Korta filmlektioner du tittar på när det passar, med arbetsböcker som tar dig från tanke till färdig plan.</p>
     </div>
     <div class="mods">
-      <div class="mod"><div class="num">01</div><h3>Lär känna ditt hus</h3><p>Husets historia, stil och själ – grunden som allt annat vilar på.</p></div>
-      <div class="mod"><div class="num">02</div><h3>Vision &amp; röd tråd</h3><p>Sätt ord på din stil och skapa en känsla som håller ihop hela hemmet.</p></div>
-      <div class="mod"><div class="num">03</div><h3>Rätt ordning</h3><p>Vad görs först? Planen som sparar både tid och pengar.</p></div>
-      <div class="mod"><div class="num">04</div><h3>Budget &amp; tidsplan</h3><p>Realistiska siffror och mallar så projektet inte drar iväg.</p></div>
-      <div class="mod"><div class="num">05</div><h3>Material &amp; färg</h3><p>Välj golv, kök, kakel och kulörer som åldras vackert.</p></div>
-      <div class="mod"><div class="num">06</div><h3>Inredning &amp; finish</h3><p>Möblering, ljus och detaljer som får huset att kännas färdigt.</p></div>
+      <div class="mod"><div class="num">01</div><h3>Lär känna ditt hus</h3><p>Husets historia, stil och själ – grunden som allt annat vilar på.</p><div class="meta">3 lektioner · husanalys-mall</div></div>
+      <div class="mod"><div class="num">02</div><h3>Vision &amp; röd tråd</h3><p>Sätt ord på din stil och skapa en känsla som håller ihop hela hemmet.</p><div class="meta">4 lektioner · stilguide</div></div>
+      <div class="mod"><div class="num">03</div><h3>Rätt ordning</h3><p>Vad görs först? Planen som sparar både tid och pengar.</p><div class="meta">3 lektioner · projektplan-mall</div></div>
+      <div class="mod"><div class="num">04</div><h3>Budget &amp; tidsplan</h3><p>Realistiska siffror och mallar så projektet inte drar iväg.</p><div class="meta">4 lektioner · budgetmall</div></div>
+      <div class="mod"><div class="num">05</div><h3>Material &amp; färg</h3><p>Välj golv, kök, kakel och kulörer som åldras vackert.</p><div class="meta">4 lektioner · materialguide</div></div>
+      <div class="mod"><div class="num">06</div><h3>Inredning &amp; finish</h3><p>Möblering, ljus och detaljer som får huset att kännas färdigt.</p><div class="meta">4 lektioner · inredningschecklista</div></div>
+    </div>
+    <div class="stat-strip">
+      <div class="s"><b>6</b><span>moduler</span></div>
+      <div class="s"><b>22</b><span>filmlektioner</span></div>
+      <div class="s"><b>8</b><span>mallar &amp; arbetsblad</span></div>
+      <div class="s"><b>∞</b><span>livstidstillgång</span></div>
     </div>
   </div>
 </section>
@@ -361,43 +383,61 @@
   </div>
 </section>
 
+<!-- VALUE JUSTIFICATION -->
+<section class="band-ink">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Räkna på värdet</span>
+      <h2>En plan som betalar sig många gånger om.</h2>
+      <p style="color:rgba(252,250,245,.82)">Det dyraste med en renovering är sällan kursen – det är besluten du tvingas göra om.</p>
+    </div>
+    <div class="value-row">
+      <div class="value-card">
+        <span class="eyebrow">Utan plan</span>
+        <div class="big">50 000–150 000 kr</div>
+        <p>Ett förhastat köksval, fel arbetsordning eller en inredning som inte håller ihop – misstag i ett äldre hus kostar ofta tiotusentals kronor att göra om.</p>
+      </div>
+      <div class="value-card">
+        <span class="eyebrow">Med kursen</span>
+        <div class="big">15 000 kr – en gång</div>
+        <p>Samma metod som en inredare och renoveringsplanerare på plats, men till en bråkdel av priset – och som du äger för alltid.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- PRICING -->
 <section class="band-cream2" id="pris">
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Anmälan</span>
-      <h2>Välj hur du vill gå kursen</h2>
-      <p>Samma metod – med eller utan live-träffar och personlig vägledning från oss.</p>
+      <h2>En kurs – allt ingår</h2>
+      <p>Du ser exakt vad du får innan du bestämmer dig. Inga dolda nivåer, inga överraskningar.</p>
     </div>
-    <div class="pricing" id="anmalan">
-      <div class="plan">
-        <h3>Kursen</h3>
-        <div class="price">1 995 kr</div>
-        <div class="sub">Gå i din egen takt, för alltid.</div>
-        <ul class="checks">
-          <li>Alla sex moduler med filmlektioner</li>
-          <li>Digital arbetsbok med alla mallar</li>
-          <li>Budget- och tidsplansmallar</li>
-          <li>Tillgång utan tidsgräns</li>
-        </ul>
-        <a href="#" class="btn btn-ghost">Anmäl dig</a>
-      </div>
+    <div class="pricing single" id="anmalan">
       <div class="plan featured">
-        <span class="tag">Populärast</span>
-        <h3>Kursen + live &amp; vägledning</h3>
-        <div class="price">4 995 kr</div>
-        <div class="sub">Kursen plus löpande live-stöd så du håller tempot och blir klar.</div>
+        <span class="tag">Kursen</span>
+        <h3>Gårdsstyling-kursen</h3>
+        <div class="price">15 000 kr</div>
+        <div class="sub">Eller dela upp i 3 × 5 000 kr. Livstidstillgång.</div>
         <ul class="checks">
-          <li>Allt i Kursen</li>
+          <li>Alla sex moduler – 22 filmlektioner i din egen takt</li>
+          <li>Digital arbetsbok med alla 8 mallar (budget, tidsplan, stil, material)</li>
           <li><strong>Månatliga live-träffar i grupp</strong> (Zoom) – ställ frågor och håll tempo</li>
-          <li>Ett personligt planeringssamtal (45 min)</li>
+          <li>Personligt planeringssamtal (45 min) för just ditt hus</li>
           <li>Feedback på din plan och dina materialval</li>
-          <li>Prioriterad hjälp via mejl</li>
+          <li>Livstidstillgång och alla framtida uppdateringar</li>
         </ul>
-        <a href="#" class="btn btn-primary">Anmäl dig</a>
+        <a href="#" class="btn btn-primary">Anmäl dig till kursen</a>
+        <p class="guarantee">14 dagars nöjd-garanti · Delbetalning möjlig · Nästa start 23 januari</p>
+      </div>
+      <div class="call-note">
+        <span class="eyebrow">Inte redo att boka?</span>
+        <h3>Boka ett kostnadsfritt samtal först.</h3>
+        <p>Berätta om ditt hus så hjälper vi dig se om kursen är rätt för dig – helt utan förpliktelser.</p>
+        <a href="tel:0703393964" class="btn btn-ghost">Boka samtal</a>
       </div>
     </div>
-    <p style="text-align:center;color:var(--text);font-size:.9rem;margin-top:24px">14 dagars öppet köp · Delbetalning möjlig · Nästa start 23 januari</p>
   </div>
 </section>
 
@@ -412,7 +452,7 @@
       <details open><summary>Måste jag vara mitt i en renovering?<span class="pm"></span></summary><p>Nej. Kursen passar lika bra om du precis köpt huset, drömmer om framtiden eller står mitt i ett projekt som kört fast. Du jobbar utifrån där du är.</p></details>
       <details><summary>Hur lång tid tar kursen?<span class="pm"></span></summary><p>Du bestämmer själv. Lektionerna är korta och du har tillgången kvar, så du kan gå den på en helg eller sprida ut den över månader.</p></details>
       <details><summary>Fungerar den för alla typer av hus?<span class="pm"></span></summary><p>Metoden är gjord för äldre hus – sekelskifte, torp, gårdar, 60-tal – men principerna fungerar för de flesta hem med karaktär.</p></details>
-      <details><summary>Vad är skillnaden mot att anlita er på plats?<span class="pm"></span></summary><p>Kursen ger dig vår metod till en bråkdel av priset. Vill du ha oss mer involverade finns alternativet med live-träffar och personlig vägledning – eller boka ett uppdrag direkt.</p></details>
+      <details><summary>Vad är skillnaden mot att anlita er på plats?<span class="pm"></span></summary><p>Kursen ger dig vår metod – inklusive live-träffar och ett personligt samtal – till en bråkdel av vad det kostar att anlita oss på plats för hela projektet. Vill du ha oss helt involverade kan du boka ett uppdrag direkt.</p></details>
       <details><summary>Kan jag delbetala?<span class="pm"></span></summary><p>Ja, delbetalning erbjuds i kassan. Du har också 14 dagars öppet köp.</p></details>
     </div>
   </div>
