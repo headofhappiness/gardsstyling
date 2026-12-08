@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gårdsstyling – frågor att ta ställning till</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF8F2; --cream2:#F3EEE4; --paper:#FFFFFF;
+    --gold:#A8905A; --gold-soft:#CBBB8E; --gold-pale:#F4ECDC;
+    --sage:#9AA183; --sage-pale:#EBEEE4;
+    --clay:#B07A5E; --clay-pale:#F5E9E0;
+    --blue:#6F8794; --blue-pale:#E6ECEF;
+    --plum:#8A7391; --plum-pale:#EEE8F0;
+    --green:#7C8A5E; --green-pale:#EBEEDF;
+    --ink:#3C372E; --text:#5F584C; --line:#E7E0D2;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--text);
+    font-family:"Mulish",system-ui,sans-serif;line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:860px;margin:0 auto;padding:48px 24px 80px}
+  h1,h2,h3{font-family:"Playfair Display",Georgia,serif;color:var(--ink);font-weight:600;line-height:1.2}
+  .eyebrow{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+  header h1{font-size:clamp(2rem,4.5vw,2.9rem);color:var(--gold);margin:14px 0 10px}
+  header .sub{font-size:1.1rem;color:var(--text);max-width:62ch}
+  .meta{margin-top:18px;font-size:.85rem;color:var(--text)}
+  .draft{display:inline-block;margin-top:14px;background:rgba(168,144,90,.12);border:1px solid var(--gold-soft);
+    color:var(--ink);border-radius:6px;padding:8px 14px;font-size:.8rem}
+  .seen{display:block;margin-top:12px;background:var(--sage-pale);border:1px solid var(--sage);
+    color:var(--ink);border-radius:8px;padding:10px 16px;font-size:.85rem}
+  .seen b{color:var(--ink)}
+  .lead{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:24px 26px;margin:30px 0 10px}
+  .lead p{margin:0 0 12px}.lead p:last-child{margin:0}
+
+  .callout{background:var(--ink);color:#EFE9DC;border-radius:12px;padding:26px 28px;margin:26px 0}
+  .callout .eyebrow{color:var(--gold-soft)}
+  .callout h3{color:#fff;font-size:1.45rem;margin:8px 0 10px}
+  .callout ul li{color:#EFE9DC}
+  .callout ul li::before{background:var(--gold-soft)}
+  .callout b{color:#fff}
+  .callout .brand{font-family:"Playfair Display",serif;font-size:1.3rem;color:var(--gold-soft);margin:18px 0 0;line-height:1.3}
+
+  .parthead{margin:50px 0 2px;border-top:2px solid var(--gold-soft);padding-top:26px}
+  .parthead h2{font-size:1.65rem;margin:6px 0 0;color:var(--ink)}
+  .parthead p{margin:8px 0 0;font-size:.98rem;max-width:66ch}
+
+  section.card{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--gold);
+    border-radius:10px;padding:26px 28px;margin:20px 0}
+  .num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;
+    background:var(--gold);color:#fff;font-family:"Playfair Display",serif;font-size:1rem;margin-right:12px;flex:none}
+  section.card h2{display:flex;align-items:center;font-size:1.35rem;margin:0 0 6px}
+  section.card .obs{margin:10px 0 0}
+  ul{margin:12px 0 0;padding-left:0;list-style:none}
+  ul li{position:relative;padding-left:22px;margin:8px 0}
+  ul li::before{content:"";position:absolute;left:2px;top:11px;width:6px;height:6px;border-radius:50%;background:var(--sage)}
+  .rec{background:var(--sage-pale);border-radius:8px;padding:14px 16px;margin-top:16px;font-size:.98rem}
+  .rec b{color:var(--ink)}
+  .box{background:var(--cream2);border-radius:10px;padding:20px 22px;margin-top:16px;font-size:.95rem}
+  .box h4{margin:0 0 10px;font-family:"Mulish",sans-serif;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+  .box table{width:100%;border-collapse:collapse;font-size:.92rem}
+  .box td{padding:6px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  .box tr:last-child td{border-bottom:none}
+  .box td:first-child{padding-right:14px;color:var(--ink);font-weight:600}
+  .box td:last-child{text-align:right;white-space:nowrap;color:var(--ink)}
+  .names{display:grid;grid-template-columns:1fr;gap:8px;margin-top:12px}
+  .names div{background:var(--cream2);border-radius:6px;padding:10px 14px;font-size:.95rem}
+  .names b{color:var(--ink)}
+  .answer{background:var(--ink);color:#F3EEE4;border-radius:8px;padding:14px 18px;margin-top:16px;font-size:.98rem}
+  .answer b{color:var(--gold-soft)}
+
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:18px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .compare .col{padding:18px 20px}
+  .compare .col.a{background:var(--cream2)}
+  .compare .col.b{background:var(--gold-pale)}
+  .compare h4{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;font-family:"Mulish",sans-serif}
+  .compare .a h4{color:var(--text)}
+  .compare .b h4{color:var(--gold)}
+  .compare ul{margin:0}
+  .compare li{font-size:.9rem;margin:7px 0}
+  .compare .a li::before{background:var(--text)}
+  .compare .b li::before{background:var(--gold)}
+
+  .method{display:flex;flex-direction:column;gap:9px;margin-top:18px}
+  .step{display:flex;gap:14px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);
+    border-left:5px solid var(--gold);border-radius:9px;padding:14px 16px}
+  .step .n{font-family:"Playfair Display",serif;font-size:1.4rem;color:var(--gold);font-weight:600;flex:none;width:30px;line-height:1.1}
+  .step .t{color:var(--ink);font-weight:700}
+  .step .d{font-size:.9rem;color:var(--text)}
+  .step.book{border-left-color:var(--clay)}
+  .step.book .n{color:var(--clay)}
+
+  .tbl{width:100%;border-collapse:collapse;font-size:.92rem;margin-top:16px}
+  .tbl th{text-align:left;font-family:"Mulish",sans-serif;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--gold);border-bottom:2px solid var(--gold-soft);padding:9px 10px}
+  .tbl td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink)}
+  .tbl tr:last-child td{border-bottom:none}
+  .tbl td.r{text-align:right;white-space:nowrap}
+  .tbl .tot td{font-weight:700;border-top:2px solid var(--gold);border-bottom:none;color:var(--ink)}
+
+  .concepts{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+  .concept{border-radius:12px;padding:22px 22px;border:1px solid var(--line);border-top:5px solid var(--c);display:flex;flex-direction:column}
+  .concept.c1{--c:var(--clay);background:var(--clay-pale)}
+  .concept.c2{--c:var(--green);background:var(--green-pale)}
+  .concept.c3{--c:var(--blue);background:var(--blue-pale)}
+  .concept.c4{--c:var(--gold);background:var(--gold-pale)}
+  .concept.c5{--c:var(--plum);background:var(--plum-pale)}
+  .concept .k{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--c)}
+  .concept h3{font-size:1.28rem;margin:6px 0 2px}
+  .concept .tagline{font-style:italic;color:var(--text);margin:0 0 10px;font-size:.95rem}
+  .concept ul{margin:4px 0 0}
+  .concept ul li::before{background:var(--c)}
+  .concept .foot{margin-top:auto;padding-top:14px}
+  .concept .price{display:inline-block;background:var(--c);color:#fff;border-radius:999px;padding:4px 14px;font-weight:700;font-size:.9rem}
+  .concept .skal{margin-top:8px;font-size:.82rem;color:var(--ink)}
+  .concept .skal b{color:var(--c)}
+
+  .ladder{display:flex;flex-direction:column;gap:9px;margin-top:18px}
+  .rung{display:flex;justify-content:space-between;align-items:center;gap:14px;background:var(--paper);
+    border:1px solid var(--line);border-left:5px solid var(--c);border-radius:9px;padding:13px 16px}
+  .rung .t{color:var(--ink);font-weight:700}
+  .rung .d{font-size:.86rem;color:var(--text)}
+  .rung .p{white-space:nowrap;font-weight:700;color:var(--c)}
+  .rung.r1{--c:var(--sage)}.rung.r2{--c:var(--clay)}.rung.r3{--c:var(--green)}
+  .rung.r4{--c:var(--gold)}.rung.r5{--c:var(--blue)}.rung.r6{--c:var(--plum)}
+
+  .ads{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:18px}
+  .ad{border-radius:11px;padding:18px;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--c)}
+  .ad.a1{--c:var(--clay)}.ad.a2{--c:var(--plum)}.ad.a3{--c:var(--blue)}
+  .ad .k{font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--c)}
+  .ad h4{font-family:"Playfair Display",serif;font-size:1.05rem;color:var(--ink);margin:6px 0 8px}
+  .ad p{font-size:.9rem;margin:0}
+  .ad .cta{font-style:italic;color:var(--text);margin-top:8px;font-size:.86rem}
+
+  .closing{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:26px 28px;margin-top:20px}
+  .closing h2{font-size:1.4rem;margin:0 0 14px;color:var(--gold)}
+  .tag-note{font-size:.82rem;color:var(--text);margin-top:12px;font-style:italic}
+  footer{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:.8rem;color:var(--text)}
+  a{color:var(--gold)}
+  @media(max-width:620px){.wrap{padding:32px 16px 60px}section.card{padding:22px 18px}
+    .concepts{grid-template-columns:1fr}.ads{grid-template-columns:1fr}.compare{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <span class="eyebrow">Head of Happiness · rådgivning inom Timbanken</span>
+  <h1>Gårdsstyling: frågor att ta ställning till</h1>
+  <p class="sub">Ett underlag för affärsutveckling och paketering – så att kursen blir säljande och skalbar, utan att vi tappar tyngden och förtroendet i kärnverksamheten.</p>
+  <div class="meta">Framtaget 8 december 2026 · för Erika Forsbäck, Gårdsstyling</div>
+  <div class="draft">Utkast och diskussionsunderlag – siffror, namn och förslag är tänkta att vridas och vändas på, inte färdiga beslut.</div>
+  <div class="seen"><b>Uppdaterat utifrån Erikas egen inspelning (8 dec):</b> vi har nu lyssnat igenom hela berättelsen om varför kursen finns, dess sex kapitel och hur marknadsföringen gått hittills. Det har skärpt positioneringen nedan – den bygger på Erikas inspelning, 1:1-offerten och tidigare analys.</div>
+</header>
+
+<div class="lead">
+  <p><b>Den viktigaste insikten från inspelningen:</b> Erika och Marcus lär i första hand inte ut <em>hantverk</em> eller byggnadsvård. De lär vanliga människor att <b>lyckas med sin renovering</b> – att bli trygga projektledare och beställare för sitt eget äldre hus. Det är en starkare och tydligare position än "en kurs i renovering och inredning".</p>
+  <p>Nischan – experter på gårdar och äldre hus – är en medveten styrka och ska behållas. Två saker är värda att hålla isär: <b>kärnverksamheten (1:1)</b> som bygger förtroende och premium, och <b>kursen</b> som tillgängliggör samma metod digitalt för en bredare, mer budgetmedveten målgrupp. Första delen nedan är frågor att ta ställning till; sedan följer metoden, marknaden, konkreta koncept och kanalerna.</p>
+</div>
+
+<div class="callout">
+  <span class="eyebrow">Vad vi nu vet från Erikas inspelning</span>
+  <h3>Kärnan: erfarenheten från ~100 renoveringar, omsatt i en metod</h3>
+  <ul>
+    <li><b>~100 renoveringar av äldre hus</b> – från totalrenovering (idé till färdigt, möblerat hem) till mindre projekt, stora och små budgetar.</li>
+    <li>Det de är bäst på: nå kundens vision <b>till en rimlig peng</b> – planering, kravställning, veta var man ska vara flexibel i ett gammalt hus, och få till stilen.</li>
+    <li>Erika vill <b>lära ut metoden</b> och ta ett steg tillbaka från att själv projektleda allt – kursen är hennes sätt att göra det.</li>
+    <li>Kursen: <b>sex kapitel</b>, 4–5 inspelade lektioner per kapitel (Erika + Marcus för det byggtekniska), <b>arbetsbok</b> till varje lektion, summering per kapitel och en egen lektion om fallgropar.</li>
+  </ul>
+  <p class="brand">"Professionell renoveringskunskap – tillgänglig för fler."</p>
+</div>
+
+<section class="card" style="border-left-color:var(--clay)">
+  <h2>Positioneringen vi skulle ta fasta på</h2>
+  <p class="obs">Efter inspelningen skulle vi justera budskapet: Gårdsstyling lär dig inte att <em>renovera</em> – de lär dig att <b>lyckas med din renovering</b>. Det skiljer dem tydligt från traditionella byggnadsvårds- och hantverkskurser, och det är ett värde som är lätt att ta betalt för.</p>
+  <div class="compare">
+    <div class="col a">
+      <h4>Traditionell renoveringskurs</h4>
+      <ul>
+        <li>Lära sig olika hantverk</li>
+        <li>Förstå äldre byggnadsteknik</li>
+        <li>Lära sig om material</li>
+        <li>Renovera en viss byggnadsdel</li>
+        <li>Praktiskt genomförande</li>
+      </ul>
+    </div>
+    <div class="col b">
+      <h4>Gårdsstylings metod</h4>
+      <ul>
+        <li>Leda och planera hela projektet</li>
+        <li>Förstå vilka beslut som behöver fattas</li>
+        <li>Göra genomtänkta materialval i en helhet</li>
+        <li>Skapa en sammanhängande vision för huset</li>
+        <li>Prioritering, ekonomi och kravställning</li>
+      </ul>
+    </div>
+  </div>
+  <div class="rec"><b>Vår rekommendation:</b> gör "bli en trygg beställare och projektledare för ditt eget hus" till kursens bärande löfte. Det bygger på samma metodik som 1:1 (där Etapp 1 ensam är 60 000 kr inkl. moms) – men tillgängliggjord digitalt för dem som inte har den budgeten.</div>
+</section>
+
+<div class="parthead">
+  <span class="eyebrow">Kursens innehåll</span>
+  <h2>Metoden – sex kapitel</h2>
+  <p>Själva metoden är stark och behöver inte ändras – det är kommunikationen och paketeringen vi utvecklar. Så här beskriver Erika kapitlen:</p>
+</div>
+
+<div class="method">
+  <div class="step"><div class="n">01</div><div><div class="t">Grunden – skapa rätt förutsättningar</div><div class="d">Förväntningar, roller och mandat, egen tid, och vilken dokumentation som behöver vara på plats innan projektet.</div></div></div>
+  <div class="step"><div class="n">02</div><div><div class="t">Visionen – bestäm vart ni vill</div><div class="d">Lyfta blicken och bli tydliga mot varandra: en gemensam målbild för stil och funktion, via övningar.</div></div></div>
+  <div class="step"><div class="n">03</div><div><div class="t">Analysen – lär känna huset</div><div class="d">Exteriör, interiör, planlösning, skick, funktion och stil – och en priolista: <b>Need, Nice, No</b>.</div></div></div>
+  <div class="step"><div class="n">04</div><div><div class="t">Ramarna – anpassa drömmen till verkligheten</div><div class="d">Budget och tidsplan med mallar och guidning, så visionen möter de ekonomiska förutsättningarna.</div></div></div>
+  <div class="step"><div class="n">05</div><div><div class="t">Stilen – en sammanhängande helhet</div><div class="d">De stora materialvalen och estetiska besluten – och sedan uppdaterad budget och tidsplan.</div></div></div>
+  <div class="step"><div class="n">06</div><div><div class="t">Skapandet – förverkliga visionen</div><div class="d">Upphandla hantverkare, kravställa rätt, hålla arbetsordning och veckomöten, leda bygget i mål.</div></div></div>
+  <div class="step book"><div class="n">✦</div><div><div class="t">Din egen renoveringshandbok</div><div class="d">Arbetsboken genom varje lektion blir ett konkret beslutsunderlag för just ditt hus, din budget och din renovering. Plus en egen lektion om vanliga fallgropar.</div></div></div>
+</div>
+<p style="margin-top:14px;font-size:.95rem">Viktigt: kursen kräver inte att deltagaren blir byggnadsteknisk expert. Man ska veta <b>vad</b> man behöver ha koll på, <b>när</b> man behöver ta hjälp och <b>hur</b> man kravställer mot andra. Det sänker tröskeln och är ett säljargument i sig.</p>
+
+<div class="parthead">
+  <span class="eyebrow">Del 1</span>
+  <h2>Frågor att ta ställning till</h2>
+  <p>Besluten som avgör hur kursen paketeras, prissätts och når rätt kund.</p>
+</div>
+
+<section class="card">
+  <h2><span class="num">1</span>Namnet och varumärket</h2>
+  <p class="obs">"Gårdsstyling" är fint, etablerat och värt att vårda. Men ordet <b>styling</b> leder tanken till det sista, ytliga lagret – medan det ni faktiskt säljer är en metod för hela renoveringen. Efter inspelningen känns det ännu tydligare att kursen tjänar på ett eget namn som bär <b>metoden</b>. Ett namngivet metodvarumärke blir dessutom en immateriell tillgång i bolaget.</p>
+  <p style="margin-top:14px"><b>Namnförslag för kursen/metoden</b> (arbetsnamn att reagera på):</p>
+  <div class="names">
+    <div><b>Gårdsmetoden</b> – en egen, identifierbar metod kopplad till Gårdsstyling och all erfarenhet. Starkt som metodvarumärke.</div>
+    <div><b>Renoveringskompassen</b> – din vägledning till en lyckad renovering; lätt att förstå även för den som inte känner till Gårdsstyling.</div>
+    <div><b>Renoveringsledaren</b> – bli projektledare för din egen renovering; väldigt konkret kundvärde.</div>
+    <div><b>Rätt från början</b> – bli en bra beställare, ligg steget före, slipp dyra omtag.</div>
+    <div><b>Steget före</b> – metoden att ligga före genom hela renoveringen.</div>
+  </div>
+  <ul>
+    <li>Man kan ha flera varumärken under samma bolag – kärnan kan heta en sak och kursen/metoden en annan.</li>
+    <li>Undvik spår som "gårdsrenovering" (låter som byggföretag) eller "gårdskonsulterna" (låter som konsult åt lantbruket).</li>
+  </ul>
+  <div class="rec"><b>Vår rekommendation:</b> behåll Gårdsstyling som bolags- och premiumvarumärke för 1:1, men ge kursen ett eget metodnamn. <b>Gårdsmetoden</b> och <b>Renoveringskompassen</b> är de två vi gillar mest efter inspelningen. Namnen måste kontrolleras innan de används kommersiellt.</div>
+</section>
+
+<section class="card">
+  <h2><span class="num">2</span>Pris och paketering av kursen</h2>
+  <p class="obs">Idag: 15 000 kr, allt i ett, utan digitala träffar och utan möjlighet att se vad man köper. Inspelningen bekräftar problemet – Erika ser själv att steget "från en annons direkt till att köpa en så pass stor kurs" är för långt. Det är ett tungt första köp för en oprövad kurs.</p>
+  <div class="box">
+    <h4>Vad liknande kurser tar (research)</h4>
+    <table>
+      <tr><td>Academy Online – Certified Home Stylist (distans, ~4 v)</td><td>~12 000 kr</td></tr>
+      <tr><td>Lunds univ. – renoveringskurs (akademisk, icke-EU)</td><td>~12 333 kr</td></tr>
+      <tr><td>Norska nätkurser i inredning</td><td>28 900–31 500 NOK</td></tr>
+      <tr><td>Dedikerade "renovera äldre hus"-onlinekurser</td><td>få / saknas</td></tr>
+    </table>
+    <p style="margin:12px 0 0">Nischen är i stort sett ledig – men just därför finns ingen självklar prisreferens. <b>15 000 ligger i överkant</b> för en självgående kurs utan live-inslag eller möjlighet att se innehållet.</p>
+  </div>
+  <div class="answer"><b>Din fråga: "kan man inte höja priset sen?"</b> – Jo, och det är vanligt. Sätt ett <b>introduktions- eller grundarpris</b> för de första deltagarna mot att de ställer upp som referenser. När kursen har omdömen och bevisat värde höjer ni. Att börja lägre låser inte priset – det köper er bevisen som gör en höjning lätt att motivera.</div>
+  <div class="box">
+    <h4>En prisresa – sänk nu, höj sen</h4>
+    <table>
+      <tr><td>Första 30–50 kunderna</td><td>3 995 kr</td></tr>
+      <tr><td>Nästa lansering</td><td>4 995 kr</td></tr>
+      <tr><td>Etablerat program</td><td>5 995–6 995 kr</td></tr>
+      <tr><td>Premium (med stöd)</td><td>från 14 995 kr</td></tr>
+    </table>
+    <p style="margin:12px 0 0">Hellre en ny paketering med eget pris och tydligt värde än att marknadsföra kursen som en permanent rabatt "från 15 000 kr".</p>
+  </div>
+  <div class="rec"><b>Vår rekommendation:</b> paketera om till en prisstege med en lägre, trygg ingång och introduktionspris. Digitalt skalar, 1:1 gör det inte – fler sålda kurser tar snabbt igen en lägre marginal per styck.</div>
+</section>
+
+<section class="card">
+  <h2><span class="num">3</span>"Handbok" eller kurs?</h2>
+  <p class="obs">Renoveringshandboken döptes så för att låta konkret – och arbetsboken <em>är</em> faktiskt en handbok i kursen. Men som namn på hela produkten får "handbok" många att tänka på en fysisk bok för 200–300 kr, vilket krockar med ett fyrsiffrigt pris.</p>
+  <div class="rec"><b>Vår rekommendation:</b> låt <b>metoden/kursen</b> bära namnet (punkt 1), och behåll "din renoveringshandbok" som det fina namnet på <em>arbetsboken</em> inuti – där passar det perfekt.</div>
+</section>
+
+<section class="card">
+  <h2><span class="num">4</span>Målgrupp och budskap för kursen</h2>
+  <p class="obs">Kursen är för den som har mindre budget att köpa in all hjälp och vill lära sig metoden själv – men ändå luta sig mot någons erfarenhet – för att göra huset rättvisa, behålla stilen och få ett hus som håller. Erika utgår ofta från <b>ett par</b> (ibland syskon som ärvt ett hus) som ska renovera tillsammans. <b>Definiera målgruppen efter situation och budget, inte ålder</b> – "något yngre än 1:1" är ett antagande vi ännu inte har köpardata på.</p>
+  <ul>
+    <li>Skärp budskapet med ett tydligt "för dig som / inte för dig som" – och till dem som inte vill bli byggnadsvårdsnördar, utan vill <b>lyckas</b> med sitt projekt.</li>
+    <li>Självtestet (se Del 4) kan bli den kvalificerande ingången som lotsar rätt person till rätt erbjudande.</li>
+  </ul>
+  <div class="rec"><b>Vår rekommendation:</b> skriv kursens sida uttalat till den budgetmedvetna "gör det med stöd"-målgruppen – skild i ton och innehåll från 1:1.</div>
+</section>
+
+<section class="card">
+  <h2><span class="num">5</span>Transparens och förtroende</h2>
+  <p class="obs">Ska någon lägga flera tusen kronor vill de se exakt vad de får. Idag finns inget sätt att ta del av delar av kursen före köp. Erika vill också att sidan ska skapa förtroende, inte bara sälja – det går att förena.</p>
+  <ul>
+    <li>Visa in i kursen: en provlektion, en gratis modul eller en tydlig innehållsöversikt (metodens sex kapitel är i sig ett starkt säljande innehåll).</li>
+    <li>Låt erfarenheten sälja: <b>~100 renoveringar</b> och att ni själva renoverat närmare 20 hus. Det är det starkaste förtroendet som finns.</li>
+  </ul>
+  <div class="rec"><b>Vår rekommendation:</b> bygg förtroende med bevis (referenser, resultat, transparens) i stället för pris-trick.</div>
+</section>
+
+<section class="card">
+  <h2><span class="num">6</span>Plattform och teknik (Wix eller byte)</h2>
+  <p class="obs">Sidan ligger på Wix och ett år är nyss betalt. Kursen levereras via Kajabi. Att bygga en riktigt säljande sida kan vara enklare i ett annat verktyg – men väg in några saker först.</p>
+  <ul>
+    <li><b>SEO-risken är den stora frågan.</b> En tidigare ombyggnad sänkte trafiken ~60 %. Ett byte utan migrationsplan (behålla adresser, omdirigeringar, titlar, innehåll) kan tanka den organiska trafiken igen.</li>
+    <li>Problemet är inte trafik utan <b>konvertering och erbjudande</b> – en mer säljande sida kan konvertera den trafik och de leads som redan finns.</li>
+    <li>En färdig HTML-sida går <b>inte</b> att importera som redigerbara sidor i Wix – bara bäddas in i en ram (ej responsiv) eller byggas om i Wix editor. Oavsett verktyg måste Erika kunna uppdatera själv.</li>
+  </ul>
+  <div class="rec"><b>Vår rekommendation:</b> skilj på "förtroendesidan" (kärnan, SEO-tyngden) och en dedikerad, säljande kurssida. Börja med erbjudandet och säljsidan – hantera ett eventuellt plattformsbyte som ett eget, planerat steg med SEO-migrering.</div>
+</section>
+
+<section class="card">
+  <h2><span class="num">7</span>Affärsmål och fokus</h2>
+  <p class="obs">Målet är att omsätta 5 miljoner nästa år utan att vara uppbunden – alltså att skala det digitala, inte bara 1:1.</p>
+  <ul>
+    <li>1:1 är kärnan och premium (Etapp 1 = 60 000 kr inkl. moms). Bär förtroendet men skalar inte.</li>
+    <li>Kursen är skalningen – och måste bli ett bevisat, paketerat och konverterande erbjudande.</li>
+    <li>En enda dyr kurs räcker troligen inte till 5 mkr (se Del 2). En bredare produktportfölj minskar beroendet.</li>
+  </ul>
+  <div class="rec"><b>Vår rekommendation:</b> låt 1:1 och kursen ha olika budskap, pris och gärna varumärke – men samma trovärdiga kärna: er erfarenhet av gårdar och äldre hus.</div>
+</section>
+
+<div class="parthead">
+  <span class="eyebrow">Del 2 · Fördjupning</span>
+  <h2>Marknaden och konkurrensen</h2>
+  <p>Vilka ni egentligen konkurrerar med, var luckan finns, och hur stor marknaden rimligen är.</p>
+</div>
+
+<section class="card">
+  <h2>Konkurrenter och marknadsluckan</h2>
+  <p class="obs">Gårdsstyling konkurrerar inte bara med andra kurser, utan med böcker, YouTube, Instagram, AI, gratisforum (Byggahus) och offentlig byggnadsvårdsrådgivning. Ren <b>information</b> är svår att ta mycket betalt för. Det som har högt värde är att hjälpa kunden <b>fatta rätt beslut i rätt ordning, undvika dyra misstag och få en genomtänkt helhet</b> – alltså precis Erikas metod.</p>
+  <div class="box">
+    <h4>Svenska aktörer att studera</h4>
+    <table>
+      <tr><td>Kulturarvsspecialisterna</td><td>digitala kurser, vissa från 99 kr – låga trösklar, många produkter</td></tr>
+      <tr><td>Erika Åberg / Erikas hus</td><td>byggnadsvård, starkt personligt varumärke</td></tr>
+      <tr><td>Omreda</td><td>rådgivning + utbildning, varsam renovering (~4 950 kr/halvdag)</td></tr>
+      <tr><td>Slöjd &amp; Byggnadsvård</td><td>specialistkunskap om gamla hus – möjlig partner lika mycket som konkurrent</td></tr>
+    </table>
+  </div>
+  <p style="margin-top:16px"><b>Internationella förebilder</b> – här ligger affärsmodellerna närmast det Gårdsstyling kan bli:</p>
+  <table class="tbl">
+    <tr><th>Aktör</th><th>Land</th><th>Modell</th></tr>
+    <tr><td><a href="https://renovationcollaborative.com.au/courses/">Renovation Collaborative</a></td><td>AU</td><td>11 delkurser i 4 faser, köp enskilt eller i paket, olika vägar beroende på var kunden är</td></tr>
+    <tr><td><a href="https://www.smartrenovatorsacademy.com/">Smart Renovators Academy</a></td><td>AU</td><td>17 moduler + verktyg, ~197 AUD – volymprodukt</td></tr>
+    <tr><td><a href="https://www.renoversity.com/">Renoversity</a></td><td>USA</td><td>gratisnivå + medlemskap ~29 USD/mån, digital miljö med AI-stöd</td></tr>
+    <tr><td>Fifi McGee</td><td>UK</td><td>komplett program, community, livstidstillgång</td></tr>
+    <tr><td>Three Birds Reno School</td><td>AU</td><td>digital renoveringsskola, livstidstillgång</td></tr>
+    <tr><td>SPAB – Understanding Your Old Building</td><td>UK</td><td>inspelade föreläsningar – exakt rätt hustyp</td></tr>
+  </table>
+  <div class="rec"><b>Luckan:</b> få kombinerar renovering + bevarande av husets själ + renoveringsekonomi + projektledning + inredning i <b>en sammanhängande metod</b> för privatpersoner. Det är precis det Erika gör – och det vi skulle positionera henne på.</div>
+</section>
+
+<section class="card">
+  <h2>Marknadens storlek – är 5 mkr realistiskt?</h2>
+  <p class="obs">Målet om 5 mkr är en bra vision, men nischen är avgränsad. Ingen exakt statistik finns, så siffrorna är uppskattningar att validera.</p>
+  <ul>
+    <li>Ca 425 000 småhus i Sverige är byggda före 1931 (~20 %, enligt SCB). Alla är inte gårdar eller i lantlig stil.</li>
+    <li>Arbetshypotes: kring 10 000 relevanta större renoveringsprojekt per år – och långtifrån alla vill köpa digital vägledning.</li>
+  </ul>
+  <div class="box">
+    <h4>Andel av marknaden som skulle krävas (5 mkr enbart från kursen)</h4>
+    <table>
+      <tr><td>2 995 kr</td><td>2 087 kunder/år</td><td>20,9 %</td></tr>
+      <tr><td>4 995 kr</td><td>1 252 kunder/år</td><td>12,5 %</td></tr>
+      <tr><td>6 995 kr</td><td>894 kunder/år</td><td>8,9 %</td></tr>
+      <tr><td>14 995 kr</td><td>417 kunder/år</td><td>4,2 %</td></tr>
+    </table>
+    <p style="margin:12px 0 0">Antagande: 25 % moms och 10 000 potentiella kundhushåll/år. Att nå ~12 % ett givet år vore mycket ambitiöst – vilket talar för en bredare produktportfölj.</p>
+  </div>
+  <div class="rec"><b>Vår rekommendation:</b> validera marknaden innan målet spikas – sökvolymer, tidigare annonsdata och faktiska köp hittills.</div>
+</section>
+
+<section class="card">
+  <h2>En alternativ väg till 5 miljoner</h2>
+  <p class="obs">I stället för att hela omsättningen ska komma från en enda dyr kurs kan en bredare produktmix minska beroendet och sänka köptröskeln. Ett <b>räkneexempel, inte en prognos</b>.</p>
+  <table class="tbl">
+    <tr><th>Produkt</th><th>Pris ink. moms</th><th>Årsvolym</th><th>Intäkt ex. moms</th></tr>
+    <tr><td>Introduktionskurs</td><td class="r">995 kr</td><td class="r">1 000</td><td class="r">796 000 kr</td></tr>
+    <tr><td>Temakurser</td><td class="r">1 495 kr</td><td class="r">500</td><td class="r">598 000 kr</td></tr>
+    <tr><td>Komplett program</td><td class="r">5 995 kr</td><td class="r">450</td><td class="r">2 158 200 kr</td></tr>
+    <tr><td>Premiumprogram</td><td class="r">14 995 kr</td><td class="r">50</td><td class="r">599 800 kr</td></tr>
+    <tr><td>Medlemskap*</td><td class="r">299 kr/mån</td><td class="r">300</td><td class="r">861 120 kr</td></tr>
+    <tr class="tot"><td>Totalt</td><td></td><td></td><td class="r">5 013 120 kr</td></tr>
+  </table>
+  <p style="margin:12px 0 0;font-size:.88rem">*~300 genomsnittligt betalande medlemmar under året. Samma kund kan köpa flera produkter. Förutsätter 25 % moms.</p>
+</section>
+
+<div class="parthead">
+  <span class="eyebrow">Del 3 · Koncept</span>
+  <h2>Fem koncept för en skalbar affär</h2>
+  <p>Fem riktningar som bygger på samma metodmaterial men fyller olika roller i kundresan. De utesluter inte varandra. Namnen är arbetsnamn.</p>
+</div>
+
+<div class="concepts">
+  <div class="concept c1">
+    <div class="k">Koncept 1 · Renoveringsprogram</div>
+    <h3>Gårdsmetoden</h3>
+    <p class="tagline">Från husdröm till verklighet – med rätt beslut hela vägen.</p>
+    <ul>
+      <li>Det kompletta programmet: metodens sex kapitel</li>
+      <li>Inspelade lektioner, övningar och mallar</li>
+      <li>Din egen renoveringshandbok (arbetsbok)</li>
+      <li>Ett eget metodvarumärke att bygga vidare på</li>
+    </ul>
+    <div class="foot">
+      <span class="price">4 995–6 995 kr</span>
+      <div class="skal">Byggs med befintligt material · <b>Skalbarhet: mycket hög</b></div>
+    </div>
+  </div>
+
+  <div class="concept c2">
+    <div class="k">Koncept 2 · Kunskapsbutik</div>
+    <h3>Hus med historia</h3>
+    <p class="tagline">All kunskap du behöver – efter behov.</p>
+    <ul>
+      <li>Innan du köper en gammal gård – 695 kr</li>
+      <li>Renovera i rätt ordning – 995 kr</li>
+      <li>Skapa din renoveringsbudget – 995 kr</li>
+      <li>Anlita hantverkare &amp; jämför offerter – 995 kr</li>
+      <li>Komplett kurspaket – 5 995 kr</li>
+    </ul>
+    <div class="foot">
+      <span class="price">695–5 995 kr</span>
+      <div class="skal">Kunden köper bara det den behöver nu · <b>Skalbarhet: mycket hög</b></div>
+    </div>
+  </div>
+
+  <div class="concept c3">
+    <div class="k">Koncept 3 · Projektverktyg</div>
+    <h3>Mitt husprojekt</h3>
+    <p class="tagline">Din digitala projektledare genom hela renoveringen.</p>
+    <ul>
+      <li>Budget, tidsplan och prioriteringar</li>
+      <li>Material- och produktval, dokumentation</li>
+      <li>Checklistor och kursinnehåll vid behov</li>
+      <li>AI-assistent på ert kvalitetssäkrade material</li>
+    </ul>
+    <div class="foot">
+      <span class="price">299–399 kr/mån</span>
+      <div class="skal">Återkommande intäkter · kräver systemutveckling · <b>störst potential på sikt</b></div>
+    </div>
+  </div>
+
+  <div class="concept c4">
+    <div class="k">Koncept 4 · Inför husköpet</div>
+    <h3>Från husdröm till husköp</h3>
+    <p class="tagline">Drömhus eller början på ett dyrt misstag?</p>
+    <ul>
+      <li>Förbered dig inför visningar</li>
+      <li>Förstå renoveringsbehov och uppskatta kostnader</li>
+      <li>Rätt frågor till besiktning och mäklare</li>
+    </ul>
+    <div class="foot">
+      <span class="price">695–1 495 kr</span>
+      <div class="skal">Fångar kunden tidigt · öppnar mäklarsamarbeten · <b>Skalbarhet: mycket hög</b></div>
+    </div>
+  </div>
+
+  <div class="concept c5">
+    <div class="k">Koncept 5 · Premium</div>
+    <h3>Din gårdsdröm</h3>
+    <p class="tagline">Helhetsrenovering med experterna vid din sida.</p>
+    <ul>
+      <li>Det kompletta programmet</li>
+      <li>+ individuella rådgivningstillfällen</li>
+      <li>eller återkommande gemensamma frågestunder</li>
+    </ul>
+    <div class="foot">
+      <span class="price">14 995–22 495 kr</span>
+      <div class="skal">Behåller en exklusiv prisposition · <b>Skalbarhet: medel</b></div>
+    </div>
+  </div>
+
+  <div class="concept c4" style="--c:var(--ink);background:#F1EDE3">
+    <div class="k" style="color:var(--ink)">Vår favorit</div>
+    <h3>Metodprogram + kunskapsbutik</h3>
+    <p class="tagline">Snabbast att bygga med dagens material.</p>
+    <ul>
+      <li>Gårdsmetoden (komplett) <b>+</b> fristående temakurser</li>
+      <li>Fångar både helhetsköparen och behovsköparen</li>
+      <li>"Mitt husprojekt" som nästa steg på sikt</li>
+    </ul>
+    <div class="foot">
+      <div class="skal">Då går affären från att sälja utbildning till att erbjuda ett verktyg kunden använder under <b>hela</b> renoveringen.</div>
+    </div>
+  </div>
+</div>
+
+<section class="card" style="border-left-color:var(--blue)">
+  <h2>Ett sammanhängande ekosystem</h2>
+  <p class="obs">Inte fem varumärken – ett sammanhängande digitalt ekosystem där alla produkter vilar på samma metodmaterial men fyller olika funktioner, från gratis till premium.</p>
+  <div class="ladder">
+    <div class="rung r1"><div><div class="t">Kostnadsfri kunskap + självtest</div><div class="d">Artiklar, filmer, guider, "hur väl förberedd är du?"</div></div><div class="p">0 kr</div></div>
+    <div class="rung r2"><div><div class="t">Inför husköpet</div><div class="d">Från husdröm till husköp</div></div><div class="p">995 kr</div></div>
+    <div class="rung r3"><div><div class="t">Temakurser</div><div class="d">Kunskap efter behov</div></div><div class="p">695–1 495 kr</div></div>
+    <div class="rung r4"><div><div class="t">Gårdsmetoden</div><div class="d">Det kompletta programmet</div></div><div class="p">5 995 kr</div></div>
+    <div class="rung r5"><div><div class="t">Mitt husprojekt</div><div class="d">Löpande digitalt projektstöd</div></div><div class="p">299 kr/mån</div></div>
+    <div class="rung r6"><div><div class="t">Premium</div><div class="d">Program + expertstöd</div></div><div class="p">14 995 kr</div></div>
+  </div>
+</section>
+
+<div class="parthead">
+  <span class="eyebrow">Del 4 · Kanaler</span>
+  <h2>Marknadsföringen – vad vi vet och vad vi skulle göra</h2>
+  <p>Inspelningen ger oss Erikas egna erfarenheter av vad hon testat. Slutsatsen: det är inte efterfrågan som saknas – det är en fungerande väg från intresse till köp.</p>
+</div>
+
+<section class="card">
+  <h2>Vad som hänt hittills – och vår tolkning</h2>
+  <table class="tbl">
+    <tr><th>Steg</th><th>Erikas erfarenhet</th><th>Vår tolkning</th></tr>
+    <tr><td>Meta-annonser för självtestet</td><td>Låg kostnad per lead</td><td>Det finns ett tydligt intresse för problemet</td></tr>
+    <tr><td>Självtestet</td><td>~300 mejlkontakter sedan juni (från noll)</td><td>En stark ingång värd att bygga vidare på</td></tr>
+    <tr><td>Mejlkampanjer</td><td>Bra öppningsfrekvens, få klick</td><td>Ämnet lockar – budskap/erbjudande/tajming behöver testas</td></tr>
+    <tr><td>Instagram (~2 000 följare)</td><td>Räckvidden föll när hon började sälja</td><td>Organisk räckvidd räcker inte som säljmotor</td></tr>
+    <tr><td>Webbinarier</td><td>Genomförda, men låg räckvidd</td><td>Bra för relation och förtroende – värt att fortsätta</td></tr>
+    <tr><td>Kursförsäljning</td><td>Svårt att sälja direkt</td><td>För stor köpbarriär – inte brist på efterfrågan</td></tr>
+  </table>
+  <div class="rec"><b>Vår rekommendation:</b> dra inte slutsatsen att marknaden inte vill ha produkten. Flera signaler är positiva. Det som saknas är en trappa från gratis intresse till ett rimligt första köp – inte mer toppen-av-tratten-trafik.</div>
+</section>
+
+<section class="card" style="border-left-color:var(--sage)">
+  <h2>Självtestet – kanske hennes viktigaste tillgång</h2>
+  <p class="obs">Erika har redan hittat något potentiella kunder nappar på: <b>"Hur väl förberedd är du inför din renovering?"</b> Vi skulle göra det till navet i hela affärsmodellen – en automatiserad kundresa som säljer åt henne utan att hon lägger tid på varje lead.</p>
+  <div class="ladder">
+    <div class="rung r1"><div><div class="t">Annons / sökning</div><div class="d">"Ska du renovera ett gammalt hus?"</div></div><div class="p">→</div></div>
+    <div class="rung r3"><div><div class="t">Kostnadsfritt självtest</div><div class="d">Hur väl förberedd är du?</div></div><div class="p">0 kr</div></div>
+    <div class="rung r4"><div><div class="t">Personligt resultat + rekommendation</div><div class="d">Automatiska mejl med relevant kunskap utifrån svaret</div></div><div class="p">→</div></div>
+    <div class="rung r2"><div><div class="t">Temakurs</div><div class="d">Köp det område kunden är svagast på</div></div><div class="p">995 kr</div></div>
+    <div class="rung r6"><div><div class="t">Komplett program</div><div class="d">Gårdsmetoden, hela vägen</div></div><div class="p">4 995 kr</div></div>
+  </div>
+  <div class="box">
+    <h4>Möjlig ny produkt: "Min renoveringsanalys"</h4>
+    <p style="margin:0">En mer omfattande digital analys – vision, husets förutsättningar, omfattning, ekonomi och tid, risker och kunskapsluckor, ansvarsfördelning, nästa beslut – som ger kunden en individuell handlingsplan. Kan börja enkelt med befintliga övningar och automatiserade resultat. <b>Pris att testa: 495–995 kr.</b></p>
+  </div>
+  <div class="rec"><b>Och de 300 som redan finns:</b> återaktivera mejllistan med ett nytt, lägre erbjudande – och bygg <b>LinkedIn</b> (Erika har 700+ relevanta kontakter: beslutsfattare och företagsledare), en kanal hon ännu inte använt.</div>
+</section>
+
+<section class="card">
+  <h2>Marknadsföring utifrån kundens fråga</h2>
+  <p class="obs">Kunden söker sällan efter "en renoveringskurs" – den söker en lösning på sitt problem. Bygg SEO, innehåll och annonser kring frågorna de faktiskt ställer.</p>
+  <table class="tbl">
+    <tr><th>Kundens fråga</th><th>Möjligt innehåll eller erbjudande</th></tr>
+    <tr><td>Vad ska vi börja med?</td><td>Gratis guide till rätt renoveringsordning</td></tr>
+    <tr><td>Vad kommer det att kosta?</td><td>Renoveringskalkylator</td></tr>
+    <tr><td>Har vi råd att köpa det här huset?</td><td>Kurs inför husköpet</td></tr>
+    <tr><td>Hur undviker vi att förstöra husets charm?</td><td>Guide till varsam renovering</td></tr>
+    <tr><td>Hur hittar vi bra hantverkare?</td><td>Checklista och offertmall</td></tr>
+    <tr><td>Hur undviker vi kostsamma misstag?</td><td>Komplett program (fallgrops-lektionen)</td></tr>
+  </table>
+</section>
+
+<section class="card" style="border-left-color:var(--clay)">
+  <h2>Tre annonskoncept att testa</h2>
+  <p class="obs">Testa vilken drivkraft som skapar störst köpintresse: ekonomisk trygghet, drömmen, eller kontroll.</p>
+  <div class="ads">
+    <div class="ad a1">
+      <div class="k">A · Ekonomisk trygghet</div>
+      <h4>Börja inte med att riva.</h4>
+      <p>Rätt beslut från början gör stor skillnad för både budget och slutresultat.</p>
+      <p class="cta">Hämta vår kostnadsfria renoveringsguide.</p>
+    </div>
+    <div class="ad a2">
+      <div class="k">B · Dröm och känsla</div>
+      <h4>Du har hittat ditt drömhus. Men var börjar du?</h4>
+      <p>Förverkliga husdrömmen utan att förlora husets själ eller glädjen på vägen.</p>
+      <p class="cta">Upptäck vår renoveringsmetod.</p>
+    </div>
+    <div class="ad a3">
+      <div class="k">C · Kontroll</div>
+      <h4>Från renoveringskaos till en tydlig plan.</h4>
+      <p>Samla idéer, prioriteringar, materialval och budget i en genomtänkt plan.</p>
+      <p class="cta">Testa hur väl förberedd du är.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card" style="border-left-color:var(--green)">
+  <h2>Samarbetspartners – större potential än vi först trodde</h2>
+  <p class="obs">Erika nämner själv en arkitekt som möjlig partner – ett mycket bra spår. Poängen är att metoden skapar värde <b>för partnern</b>, inte bara åt andra hållet: en kund som gått programmet är bättre förberedd. Tänk arkitekten som säger "gå Gårdsstylings program först, så har vi ett bättre underlag att jobba med".</p>
+  <table class="tbl">
+    <tr><th>Partner</th><th>Värde för partnern</th></tr>
+    <tr><td>Arkitekter</td><td>Bättre förberedda kunder med tydligare vision och budget</td></tr>
+    <tr><td>Inredare</td><td>Kunder som tänkt igenom helheten</td></tr>
+    <tr><td>Byggföretag</td><td>Tydligare kravställning, färre oklara beslut</td></tr>
+    <tr><td>Fastighetsmäklare (t.ex. Historiska Hem, Ludvig &amp; Co)</td><td>Ett mervärde för köpare av äldre hus och gårdar</td></tr>
+    <tr><td>Besiktningsföretag</td><td>Kunden får stöd att gå vidare efter besiktningen</td></tr>
+    <tr><td>Byggnadsvårdsbutiker / Gysinge</td><td>Relevant kunskapsprodukt för befintliga kunder</td></tr>
+  </table>
+  <p style="margin:12px 0 0;font-size:.9rem">Möjliga modeller: återförsäljarprovision, partnerlicenser, eller kurspaket som ingår i partnerns tjänst. Partnerna ovan är potentiella – inte bekräftat intresserade.</p>
+</section>
+
+<div class="closing">
+  <h2>Vår uppdaterade prioritering</h2>
+  <table class="tbl">
+    <tr><th>Prioritet</th><th>Åtgärd</th></tr>
+    <tr><td><b>Mycket hög</b></td><td>Namnge och tydliggör Gårdsstylings egen metod (Gårdsmetoden / Renoveringskompassen)</td></tr>
+    <tr><td><b>Mycket hög</b></td><td>Ny paketering och ett mer tillgängligt pris (prisstege med introduktionspris)</td></tr>
+    <tr><td><b>Mycket hög</b></td><td>Vidareutveckla självtestet och den automatiserade kundresan</td></tr>
+    <tr><td><b>Mycket hög</b></td><td>Bygg en säljande kurssida som visar det konkreta kundresultatet</td></tr>
+    <tr><td>Hög</td><td>Skapa två mindre produkter av befintligt material (ordning, budget, inför husköp)</td></tr>
+    <tr><td>Hög</td><td>Testa partnerskap – börja med arkitekten Erika redan har</td></tr>
+    <tr><td>Hög</td><td>Återaktivera de ~300 mejlkontakterna med ett nytt erbjudande</td></tr>
+    <tr><td>Medel</td><td>Utveckla LinkedIn (700+ relevanta kontakter) som kanal</td></tr>
+    <tr><td>Senare</td><td>Digitala renoveringsverktyg · internationell expansion</td></tr>
+  </table>
+  <p style="margin:16px 0 0"><b>Kärnan att bygga allt kring:</b> Erika vill demokratisera kunskap som annars bara är tillgänglig för dem som har råd med en renoveringskonsult (1:1 från 60 000 kr). Att tillgängliggöra samma metod digitalt är både en stark affär och ett fint varumärkesbudskap: <em>professionell renoveringskunskap – tillgänglig för fler.</em></p>
+  <p class="tag-note">Återstår att undersöka med faktiska siffror: annonsbudget, kostnad per lead, klickfrekvens och antal genomförda köp – det framgår inte exakt av inspelningen. Konkurrent- och marknadssiffror bygger på öppet material och ska valideras.</p>
+</div>
+
+<footer>
+  Head of Happiness – rådgivning inom Timbanken. Underlaget bygger på Erikas inspelning (8 dec 2026), 1:1-offerten och tidigare analys. Det är ett utkast; innehåll, namn och priser är förslag att ta ställning till tillsammans med Erika. Konceptnamn är arbetsnamn, inte varumärkeskontrollerade. Konkurrent-, pris- och marknadsuppgifter bygger på öppna sökningar och ska ses som ungefärliga.
+</footer>
+
+</div>
+</body>
+</html>
