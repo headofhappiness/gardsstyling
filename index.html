@@ -36,7 +36,7 @@
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 clamp(22px,5vw,46px)}
   .eyebrow{font-weight:600;font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);display:inline-block}
   .band-sage .eyebrow,.band-ink .eyebrow{color:var(--gold-soft)}
-  .btn{display:inline-flex;align-items:center;gap:.5em;font-family:"Mulish",sans-serif;font-weight:600;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;line-height:1;padding:16px 30px;border-radius:2px;border:1px solid transparent;text-decoration:none;cursor:pointer;transition:all .22s ease;white-space:nowrap}
+  .btn{display:inline-flex;align-items:center;gap:.5em;font-family:"Mulish",sans-serif;font-weight:600;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;line-height:1;padding:16px 30px;border-radius:10px;border:1px solid transparent;text-decoration:none;cursor:pointer;transition:all .22s ease;white-space:nowrap}
   .btn-primary{background:var(--gold);color:var(--paper)}
   .btn-primary:hover{background:var(--gold-dark)}
   .btn-ghost{background:transparent;border-color:var(--gold);color:var(--gold)}
@@ -75,9 +75,9 @@
   .hero-copy .lead{font-size:1.2rem;color:var(--text);max-width:40ch;margin-bottom:30px}
   .hero-copy .hero-cta{justify-content:flex-start}
   .hero-copy .trust{justify-content:flex-start}
-  .hero-media{position:relative;border-radius:4px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/5}
+  .hero-media{position:relative;border-radius:16px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/5}
   .hero-media img{width:100%;height:100%;object-fit:cover}
-  .hero-badge{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border-radius:3px;padding:12px 18px;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;box-shadow:var(--shadow);line-height:1.3}
+  .hero-badge{position:absolute;top:20px;left:20px;background:var(--paper);color:var(--ink);border-radius:12px;padding:12px 18px;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;box-shadow:var(--shadow);line-height:1.3}
   .hero-badge b{display:block;font-family:"Playfair Display",serif;font-size:1.5rem;color:var(--gold);letter-spacing:0;text-transform:none;margin-top:3px}
   /* promise strip */
   .promise{padding:clamp(40px,5vw,60px) 0}
@@ -112,15 +112,21 @@
 
   /* pains */
   .pain-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-  .pain{text-align:center;padding:10px 14px}
+  .pain{text-align:center;padding:30px 26px;background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 36px -30px rgba(64,59,50,.6)}
   .pain .ic{display:flex;width:58px;height:58px;margin:0 auto 18px;align-items:center;justify-content:center;border:1px solid var(--gold);border-radius:50%;color:var(--gold);font-size:1.4rem}
   .pain h3{font-size:1.22rem;margin-bottom:10px}
   .pain p{font-size:.97rem}
+  /* why boxes */
+  .whys{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .why{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:34px 30px;box-shadow:0 14px 36px -30px rgba(64,59,50,.55)}
+  .why .ic{display:flex;width:54px;height:54px;margin-bottom:18px;align-items:center;justify-content:center;border-radius:50%;background:rgba(177,154,99,.14);color:var(--gold);font-size:1.3rem}
+  .why h3{font-size:1.24rem;margin-bottom:10px}
+  .why p{font-size:.98rem}
 
   /* split */
   .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,5vw,70px);align-items:center}
   .split.rev .media{order:2}
-  .split .media{border-radius:3px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:5/4}
+  .split .media{border-radius:16px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:5/4}
   .split .media img{width:100%;height:100%;object-fit:cover}
   .split h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin:16px 0 20px}
   .split p{margin-bottom:16px}
@@ -132,7 +138,7 @@
 
   /* modules */
   .mods{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-  .mod{background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:34px 30px;transition:transform .25s,box-shadow .25s}
+  .mod{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:34px 30px;box-shadow:0 14px 36px -30px rgba(64,59,50,.55);transition:transform .25s,box-shadow .25s}
   .mod:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
   .mod .num{font-family:"Playfair Display",serif;font-style:italic;font-size:1.3rem;color:var(--gold-soft)}
   .mod h3{font-size:1.3rem;margin:8px 0 12px}
@@ -143,7 +149,7 @@
   .stat-strip .s b{display:block;font-family:"Playfair Display",serif;font-size:2.4rem;color:var(--gold);line-height:1;margin-bottom:6px}
   .stat-strip .s span{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--text)}
   .value-row{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:920px;margin:0 auto}
-  .value-card{background:rgba(252,250,245,.06);border:1px solid rgba(203,187,142,.3);border-radius:3px;padding:36px 34px}
+  .value-card{background:rgba(252,250,245,.06);border:1px solid rgba(203,187,142,.3);border-radius:16px;padding:36px 34px}
   .value-card .eyebrow{color:var(--gold-soft)}
   .value-card .big{font-family:"Playfair Display",serif;font-size:2.1rem;color:var(--paper);margin:10px 0 14px}
   .value-card p{color:rgba(252,250,245,.8);font-size:.97rem}
@@ -168,14 +174,14 @@
   .photoband .veil{position:absolute;inset:0;background:linear-gradient(rgba(55,61,46,.42),rgba(55,61,46,.58))}
   .photoband .pb-inner{position:relative;z-index:2;max-width:840px;padding:0 28px;color:var(--paper)}
   .photoband h2{color:var(--paper)}
-  .gallery a{display:block;overflow:hidden;border-radius:3px;aspect-ratio:3/4}
+  .gallery a{display:block;overflow:hidden;border-radius:14px;aspect-ratio:3/4}
   .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
   .gallery a:hover img{transform:scale(1.06)}
   .gallery .tall{grid-row:span 1}
 
   /* quotes */
   .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-  .quote{background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:32px 30px}
+  .quote{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:32px 30px;box-shadow:0 14px 36px -30px rgba(64,59,50,.55)}
   .quote .stars{display:block;margin-bottom:14px;font-size:.95rem}
   .quote blockquote{font-family:"Playfair Display",serif;font-style:italic;font-size:1.22rem;line-height:1.45;color:var(--ink);margin-bottom:18px}
   .quote .who{font-size:.86rem;letter-spacing:.04em}
@@ -183,9 +189,9 @@
 
   /* pricing */
   .pricing{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;max-width:880px;margin:0 auto}
-  .plan{background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:40px 36px;display:flex;flex-direction:column;position:relative}
+  .plan{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:40px 36px;display:flex;flex-direction:column;position:relative}
   .plan.featured{border:1px solid var(--gold);box-shadow:var(--shadow)}
-  .plan .tag{position:absolute;top:-12px;left:36px;background:var(--gold);color:var(--paper);font-size:.66rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:7px 16px;border-radius:2px}
+  .plan .tag{position:absolute;top:-12px;left:36px;background:var(--gold);color:var(--paper);font-size:.66rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:7px 16px;border-radius:8px}
   .plan h3{font-size:1.5rem;margin-bottom:6px}
   .plan .price{font-family:"Playfair Display",serif;font-size:2.8rem;color:var(--ink);margin:12px 0 4px}
   .plan .price small{font-size:1rem;color:var(--text);font-family:"Mulish",sans-serif}
@@ -207,7 +213,7 @@
   .faq p{padding:0 0 26px;max-width:66ch}
 
   /* final */
-  .final{position:relative;text-align:center;border-radius:4px;overflow:hidden;color:var(--paper)}
+  .final{position:relative;text-align:center;border-radius:20px;overflow:hidden;color:var(--paper)}
   .final .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .final .veil{position:absolute;inset:0;background:linear-gradient(rgba(64,59,50,.62),rgba(64,59,50,.72))}
   .final .inner{position:relative;z-index:2;padding:clamp(60px,8vw,110px) 28px}
@@ -223,11 +229,11 @@
   footer a:hover{color:var(--paper)}
   footer ul{list-style:none;display:grid;gap:11px}
   .foot-bottom{border-top:1px solid rgba(252,250,245,.14);padding-top:26px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.82rem;color:rgba(252,250,245,.5)}
-  .draft-note{background:rgba(203,187,142,.14);border:1px solid rgba(203,187,142,.4);color:var(--paper);border-radius:3px;padding:12px 18px;font-size:.82rem;margin-bottom:30px;text-align:center}
+  .draft-note{background:rgba(203,187,142,.14);border:1px solid rgba(203,187,142,.4);color:var(--paper);border-radius:12px;padding:12px 18px;font-size:.82rem;margin-bottom:30px;text-align:center}
 
   @media(max-width:900px){
     .pain-grid{grid-template-columns:1fr 1fr}
-    .mods{grid-template-columns:1fr}
+    .mods,.whys{grid-template-columns:1fr}
     .split{grid-template-columns:1fr;gap:30px}
     .split.rev .media{order:0}
     .steps{grid-template-columns:1fr;max-width:420px}
@@ -324,6 +330,22 @@
   </div>
 </section>
 
+<!-- WHY / VARFOR KURSEN -->
+<section class="band-paper">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Därför kursen</span>
+      <h2>Det som får dig att våga börja – och faktiskt bli klar.</h2>
+      <p>Inte fler lösryckta idéer. En metod, en ordning och verktygen du behöver – allt samlat på ett ställe.</p>
+    </div>
+    <div class="whys">
+      <div class="why"><span class="ic">✓</span><h3>En färdig plan för ditt hus</h3><p>Ordning, budget, stil och material i rätt följd – ett konkret beslutsunderlag, inte en Pinterest-tavla.</p></div>
+      <div class="why"><span class="ic">◆</span><h3>Metoden från 100+ projekt</h3><p>Samma tänk som när vi står på plats hos en kund – nu i din egen takt, när det passar dig.</p></div>
+      <div class="why"><span class="ic">❖</span><h3>Verktyg du använder direkt</h3><p>Färdiga mallar för budget, tidsplan och materialval – plus månatliga live-träffar där du får svar.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- VALUE -->
 <section id="kursen" class="band-sand">
   <div class="wrap split">
@@ -344,7 +366,7 @@
 </section>
 
 <!-- MODULES -->
-<section class="band-sage-pale">
+<section class="band-cream2">
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Det här ingår</span>
