@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gårdsstyling – vår respons på din feedback</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF8F2; --cream2:#F3EEE4; --paper:#FFFFFF;
+    --gold:#A8905A; --gold-soft:#CBBB8E; --gold-pale:#F4ECDC;
+    --sage:#9AA183; --sage-pale:#EBEEE4; --sage-dark:#6E7556;
+    --clay:#B07A5E; --clay-pale:#F5E9E0; --clay-dark:#8F563A;
+    --ink:#3C372E; --text:#5F584C; --line:#E7E0D2;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--text);
+    font-family:"Mulish",system-ui,sans-serif;line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto;padding:48px 24px 80px}
+  h1,h2,h3{font-family:"Playfair Display",Georgia,serif;color:var(--ink);font-weight:600;line-height:1.2}
+  .eyebrow{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+  header h1{font-size:clamp(2rem,4.5vw,2.8rem);color:var(--gold);margin:14px 0 10px}
+  header .sub{font-size:1.1rem;color:var(--text);max-width:60ch}
+  .meta{margin-top:18px;font-size:.85rem;color:var(--text)}
+  .draft{display:inline-block;margin-top:14px;background:rgba(168,144,90,.12);border:1px solid var(--gold-soft);
+    color:var(--ink);border-radius:6px;padding:8px 14px;font-size:.8rem}
+  .seen{display:block;margin-top:12px;background:var(--sage-pale);border:1px solid var(--sage);
+    color:var(--ink);border-radius:8px;padding:10px 16px;font-size:.85rem}
+  a{color:var(--gold)}
+
+  .legend{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 0;font-size:.82rem;align-items:center}
+  .legend .lbl{color:var(--text)}
+  .tag{display:inline-block;font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;
+    padding:4px 11px;border-radius:999px;white-space:nowrap}
+  .tag.new{background:#E3EBD9;color:var(--sage-dark)}
+  .tag.confirm{background:var(--gold-pale);color:var(--gold)}
+  .tag.adjust{background:var(--clay-pale);color:var(--clay-dark)}
+
+  .callout{background:var(--ink);color:#EFE9DC;border-radius:12px;padding:26px 28px;margin:28px 0}
+  .callout .eyebrow{color:var(--gold-soft)}
+  .callout h3{color:#fff;font-size:1.4rem;margin:8px 0 10px}
+  .callout b{color:#fff}
+
+  .qa{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:24px 26px;margin:18px 0}
+  .qa-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+  .qa-head h3{margin:0;font-size:1.3rem}
+  .you{background:var(--cream2);border-radius:8px;padding:14px 16px;margin-bottom:14px;font-size:.95rem;font-style:italic;color:var(--ink)}
+  .you .lbl{display:block;font-style:normal;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:6px}
+  .you p{margin:0}
+  .us p{margin:0 0 10px}.us p:last-child{margin:0}
+  .us ul{margin:10px 0 0;padding-left:0;list-style:none}
+  .us li{position:relative;padding-left:22px;margin:8px 0;font-size:.97rem}
+  .us li::before{content:"";position:absolute;left:2px;top:11px;width:6px;height:6px;border-radius:50%;background:var(--sage)}
+
+  .closing{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:26px 28px;margin-top:30px}
+  .closing h2{font-size:1.4rem;margin:0 0 6px;color:var(--gold)}
+  .closing ol{margin:14px 0 0;padding-left:20px}.closing ol li{margin:10px 0}
+  .fix{background:var(--clay-pale);border-radius:10px;padding:18px 20px;margin-top:20px;font-size:.92rem}
+  .fix h4{margin:0 0 8px;font-family:"Mulish",sans-serif;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay-dark)}
+  .fix ul{margin:0;padding-left:0;list-style:none}
+  .fix li{position:relative;padding-left:22px;margin:6px 0}
+  .fix li::before{content:"";position:absolute;left:2px;top:11px;width:6px;height:6px;border-radius:50%;background:var(--clay)}
+  footer{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:.8rem;color:var(--text)}
+  @media(max-width:560px){.wrap{padding:32px 16px 60px}.qa{padding:20px 18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <span class="eyebrow">Head of Happiness · rådgivning inom Timbanken</span>
+  <h1>Gårdsstyling: vår respons på din feedback</h1>
+  <p class="sub">Ett svar på dina kommentarer – och på det vi såg när vi läste din säljsida i Kajabi.</p>
+  <div class="meta">11 december 2026 · för Erika Forsbäck, Gårdsstyling</div>
+  <div class="draft">Diskussionsunderlag inför vårt möte – tankar att vända och vrida på, inte färdiga beslut.</div>
+  <div class="seen">Detta bygger på vårt första underlag (runda 1), men du behöver inte läsa det först – allt som gäller nu står här. <a href="underlag.html">Öppna runda 1 →</a></div>
+</header>
+
+<div class="legend">
+  <span class="lbl">Så läser du taggarna:</span>
+  <span class="tag new">Nytt</span><span class="lbl">ny idé från oss</span>
+  <span class="tag confirm">Bekräftar</span><span class="lbl">det du redan gör och bör behålla</span>
+  <span class="tag adjust">Justerar</span><span class="lbl">vi ändrar oss efter att ha sett Kajabi-sidan</span>
+</div>
+
+<div class="callout">
+  <span class="eyebrow">Det viktigaste vi lärde oss</span>
+  <h3>Din säljsida är redan stark – problemet ligger i vägen fram till köpet</h3>
+  <p>När vi läste din riktiga Kajabi-sida såg vi att mycket redan är på plats: en tydlig metod, "för dig som", tre prisnivåer, VIP, gratis samtal, 90 dagars garanti och en bra FAQ. Slutsatsen flyttar sig: <b>det är troligen inte priset eller sidan i sig som är problemet – det är att kall trafik skickades rakt in på en 15 000-sida, utan social proof och utan ett billigare första steg.</b> Där ska vi lägga krutet.</p>
+</div>
+
+<section class="qa">
+  <div class="qa-head"><h3>Löftet och positioneringen</h3><span class="tag confirm">Bekräftar</span></div>
+  <div class="you"><span class="lbl">Du skrev</span><p>"Jag gillar det här: Vi lär dig att lyckas med din renovering. Bli en trygg beställare och projektledare för ditt eget hus. 'Professionell renoveringskunskap – tillgänglig för fler.'"</p></div>
+  <div class="us"><p>Behåll det precis så – det är din starkaste tillgång. Det bekräftas både av din egen worksheet (FÖRE: överväldigad och osäker → EFTER: lugn och i kontroll) och av din Kajabi-sida. Gör det till den röda tråden överallt: WIX, Kajabi och självtestet.</p></div>
+</section>
+
+<section class="qa">
+  <div class="qa-head"><h3>1 · Namn och varumärke</h3><span class="tag adjust">Justerar</span></div>
+  <div class="you"><span class="lbl">Du skrev</span><p>Gårdsstyling som avsändare, kursen heter nog fortsatt Renoveringshandboken – alternativt Renoveringskompassen eller Renoveringscoacherna. Inget "gård" i kursnamnet.</p></div>
+  <div class="us"><p>Vi backar från vårt tidigare namnbyte-spår. <b>Behåll Renoveringshandboken.</b> På sidan är "handboken" det värdefulla du <em>bygger själv</em> – och med en fysisk bok (nedan) blir namnet ännu mer logiskt. Renoveringskompassen är ett fint alternativ om du vill fräscha upp. "Renoveringscoacherna" läser vi mer som ett team/varumärke än som ett produktnamn. Kort sagt: låg prioritet, lätt att låsa – och helt rätt att inte ha "gård" i kursnamnet.</p></div>
+</section>
+
+<section class="qa">
+  <div class="qa-head"><h3>2 · Pris och format</h3><span class="tag confirm">Bekräftar</span><span class="tag new">Nytt</span></div>
+  <div class="you"><span class="lbl">Du skrev</span><p>Rädd att sänka priset för mycket – det urholkar värdet och engagemanget. Funderar på att köra det som ett program i stället: startdatum, en Zoom-träff i veckan (30 min ämne + 30 min frågor), ca 12 veckor. Founding-pris, men snabbt upp till 10 000–15 000 kr.</p></div>
+  <div class="us"><p><b>Din instinkt är rätt – sänk inte priset för att "fixa" försäljningen.</b> Du ligger redan på ~15 000 (14 980 direkt, 6×2 750 vid delbetalning, VIP 22 480), och det är försvarbart för 40+ lektioner, månadsträffar och garanti.</p>
+  <p><b>Och programidén – kör på den.</b> Live-omgångar ger brådska, genomförande och framför allt <em>referenser</em> (det som saknas idag) – och motiverar priset bättre, inte sämre.</p>
+  <p>Lösningen på pris är alltså inte en billigare kurs, utan ett billigt <em>första steg</em>:</p>
+  <ul>
+    <li>Självtest → mejl-nurturing → en låg ingång (minikursen "Inför husköpet" och/eller den ifyllbara boken) → programmet.</li>
+    <li>Founding-pris för första omgången, sedan snabbt upp till 10–15k – precis som du vill.</li>
+  </ul>
+  <p>Då sänker vi tröskeln utan att sänka värdet.</p></div>
+</section>
+
+<section class="qa">
+  <div class="qa-head"><h3>3 · En fysisk, ifyllbar bok</h3><span class="tag new">Nytt</span></div>
+  <div class="you"><span class="lbl">Du skrev</span><p>Sugen på att skriva en fysisk, ifyllbar bok av innehållet – att köpa inför sin renovering eller ge bort i gåva.</p></div>
+  <div class="us"><p>Vi älskar det. Perfekt som present och som lågtröskelprodukt, och den stärker Renoveringshandboken som varumärke. Börja gärna som en <b>nedladdningsbar/ifyllbar PDF</b> (snabbt, ingen lagerrisk) och tryck fysiskt när efterfrågan finns.</p></div>
+</section>
+
+<section class="qa">
+  <div class="qa-head"><h3>4 · Kajabi-säljsidan</h3><span class="tag adjust">Justerar</span></div>
+  <div class="you"><span class="lbl">Du skrev</span><p>Jag har gjort en specifik säljsida i Kajabi – vet inte om du såg den? Budskapen där kan nog skärpas.</p></div>
+  <div class="us"><p>Vi har nu läst den – och den är <b>redan bra</b> och gör mycket rätt. Det här är finjustering, inte ombyggnad:</p>
+  <ul>
+    <li><b>Lägg till social proof.</b> Det är det enskilt största som saknas – inga omdömen/resultat syns. Börja med kundcitat och före–efter från era 1:1-projekt, och samla in från founding-omgången.</li>
+    <li><b>Förenkla prisblocket.</b> Idag ser det ut som tre paket, men två är <em>samma kurs</em> (direkt vs delbetalning). Visa hellre ett pris (14 980) "eller 6×2 750", och låt VIP vara den enda riktiga uppgraderingen.</li>
+    <li><b>Rätta inkonsekvensen:</b> månadsträffarna står bara i det nedre prisblocket, inte det övre.</li>
+    <li><b>Lägg ett tydligt FÖRE → EFTER</b> högt upp, rakt från din worksheet.</li>
+    <li><b>Luta hårdare mot nischen</b> (gårdar/äldre hus) i brödtexten – idag blir den lite generisk "renovering".</li>
+    <li><b>Brådska:</b> nästa startdatum, om du går över till program.</li>
+  </ul></div>
+</section>
+
+<section class="qa">
+  <div class="qa-head"><h3>6 · Teknik och startsidan</h3><span class="tag confirm">Bekräftar</span></div>
+  <div class="you"><span class="lbl">Du skrev</span><p>Vi har WIX + landningssidor i Kajabi, självtestet byggs i Lovable. Den nya sidan är helt kursfokuserad – vi måste hitta ett sätt att integrera 1:1-tjänsterna så vi inte tappar bort dem på själva hemsidan.</p></div>
+  <div class="us"><p>Helt rätt. WIX-startsidan ska rymma <b>båda spåren</b> – "gör det med oss" (1:1, premium) och "gör det med stöd" (kursen) – med självtestet som gemensam ingång som lotsar rätt person till rätt väg. Vår prototyp är <em>kurssidan</em>, alltså en av två vägar, inte hela startsidan.</p></div>
+</section>
+
+<section class="qa">
+  <div class="qa-head"><h3>7 · 5 mkr-målet och 1:1</h3><span class="tag adjust">Justerar</span></div>
+  <div class="you"><span class="lbl">Du skrev</span><p>Målet inkluderar även att 1:1 skalas upp ordentligt, att ni anställer en senior inredare som avlastar mig i kundprojekten, och att min man lägger mer tid i bolaget nästa år.</p></div>
+  <div class="us"><p>Det gör <b>5 mkr betydligt mer realistiskt</b>. Kursen behöver inte bära hela målet själv – det delas mellan ett högre-biljett 1:1 (nu med kapacitet) och det digitala. Vår marknadsstorleks-reservation gällde "kursen ensam" och mjuknar rejält här. <b>Nyckeln för 1:1-skalningen är rekryteringen.</b></p></div>
+</section>
+
+<section class="qa">
+  <div class="qa-head"><h3>Fokus och fördjupning</h3><span class="tag confirm">Bekräftar</span></div>
+  <div class="you"><span class="lbl">Du skrev</span><p>Jag vill fokusera på huvudprogrammet som redan är skapat. Jag kan skapa mindre minikurser av befintligt material – "Inför husköpet" gillar jag mycket. Intressant tanke att köra programmet med 3–4 starter per år i stället för evergreen.</p></div>
+  <div class="us"><p>Vi håller med fullt ut. <b>Hjälten är huvudprogrammet.</b> Lägg till ett par minikurser av befintligt material (börja med "Inför husköpet") och självtest-tratten. Det stora ekosystemet (medlemskap, "Mitt husprojekt") håller vi som vision/senare – inte nu.</p></div>
+</section>
+
+<div class="closing">
+  <h2>Om du lägger den extra timmen någonstans</h2>
+  <p>...skulle vi lägga den på tre saker – i den ordningen:</p>
+  <ol>
+    <li><b>Bestäm format:</b> live-program i omgångar (founding-pris → 10–15k) vs fortsatt evergreen – eller båda. Det styr allt annat.</li>
+    <li><b>Bygg tratten runt självtestet</b> (det du redan vet fungerar), så kalla besökare inte möts av 15k direkt.</li>
+    <li><b>Skaffa social proof</b> till Kajabi-sidan.</li>
+  </ol>
+  <p style="margin-top:12px">Namn- och plattformsfrågorna kan vänta.</p>
+  <div class="fix">
+    <h4>Vi rättar oss på tre fakta från runda 1</h4>
+    <ul>
+      <li>Kursen har <b>40+ lektioner</b> (inte 22) enligt Kajabi-sidan.</li>
+      <li>Det <b>finns</b> digitala månadsträffar (runda 1 antog att de saknades).</li>
+      <li>Priset är redan ~15k med delbetalning och ett VIP-paket – alltså ingen "platt 15 000 utan nivåer".</li>
+    </ul>
+  </div>
+</div>
+
+<footer>
+  Head of Happiness – rådgivning inom Timbanken. Ett svar på Erika Forsbäcks feedback (dec 2026) och en genomläsning av säljsidan på gardsstyling.mykajabi.com. Diskussionsunderlag; innehåll, namn och priser är förslag att ta ställning till tillsammans.
+</footer>
+
+</div>
+</body>
+</html>
