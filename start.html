@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gårdsstyling – startsida (koncept)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F3EEE4; --cream2:#F8F4EC; --paper:#FCFAF5;
+    --gold:#B19A63; --gold-dark:#9A8550; --gold-soft:#CBBB8E; --gold-pale:#F4ECDC;
+    --sage:#9AA183; --sage-dark:#848B6C; --sage-pale:#E7EBE1;
+    --sand:#F2E8D2; --ink:#403B32; --text:#6E675C; --line:#E3DCCB;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--text);
+    font-family:"Mulish",system-ui,sans-serif;line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:"Playfair Display",Georgia,serif;color:var(--ink);font-weight:600;line-height:1.15}
+  a{color:var(--gold-dark);text-decoration:none}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  .eyebrow{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+
+  .demobar{background:var(--ink);color:#EFE9DC;text-align:center;font-size:.8rem;padding:8px 16px}
+  .demobar b{color:#fff}
+
+  /* top bar */
+  header.site{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;max-width:1040px;margin:0 auto}
+  header.site .brand{font-family:"Playfair Display",serif;font-size:1.35rem;color:var(--ink);font-weight:600;letter-spacing:.02em}
+  header.site nav a{margin-left:22px;font-size:.9rem;color:var(--text);font-weight:600}
+  header.site nav a:last-child{background:var(--gold);color:#fff;padding:8px 16px;border-radius:999px}
+  @media(max-width:640px){header.site nav{display:none}}
+
+  /* hero */
+  .hero{text-align:center;padding:54px 24px 40px;max-width:820px;margin:0 auto}
+  .hero h1{font-size:clamp(2.1rem,5vw,3.1rem);color:var(--ink);margin:16px 0 14px}
+  .hero p.lead{font-size:1.18rem;max-width:62ch;margin:0 auto 26px}
+  .btn{display:inline-block;border-radius:999px;padding:13px 26px;font-weight:700;font-size:.95rem;margin:6px}
+  .btn.primary{background:var(--gold);color:#fff}
+  .btn.ghost{background:transparent;color:var(--gold-dark);border:1.5px solid var(--gold-soft)}
+  .hero-img{max-width:1040px;margin:14px auto 0;padding:0 24px}
+  .hero-img img{width:100%;height:clamp(240px,38vw,420px);object-fit:cover;border-radius:20px;display:block}
+  .proofline{text-align:center;font-size:.88rem;color:var(--text);margin:20px auto 0;letter-spacing:.02em}
+  .proofline b{color:var(--ink)}
+
+  /* two paths */
+  .paths{padding:64px 0 24px}
+  .paths .intro{text-align:center;max-width:640px;margin:0 auto 36px}
+  .paths .intro h2{font-size:clamp(1.7rem,3.5vw,2.3rem);margin:10px 0 10px}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  @media(max-width:760px){.cards{grid-template-columns:1fr}}
+  .pcard{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:34px 32px;display:flex;flex-direction:column}
+  .pcard.one{border-top:5px solid var(--gold)}
+  .pcard.two{border-top:5px solid var(--sage)}
+  .pcard .kicker{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-bottom:10px}
+  .pcard.one .kicker{color:var(--gold-dark)}
+  .pcard.two .kicker{color:var(--sage-dark)}
+  .pcard h3{font-size:1.6rem;margin:0 0 6px}
+  .pcard .tagline{font-style:italic;color:var(--ink);margin:0 0 16px}
+  .pcard ul{margin:0 0 22px;padding-left:0;list-style:none}
+  .pcard li{position:relative;padding-left:24px;margin:10px 0;font-size:.97rem}
+  .pcard li::before{content:"";position:absolute;left:3px;top:11px;width:7px;height:7px;border-radius:50%}
+  .pcard.one li::before{background:var(--gold)}
+  .pcard.two li::before{background:var(--sage)}
+  .pcard .cta{margin-top:auto}
+  .pcard .cta .btn{margin:0;width:100%;text-align:center}
+  .pcard.two .cta .btn{background:var(--sage-dark)}
+
+  /* self-test strip */
+  .selftest{margin:56px 0 0}
+  .selftest .inner{background:var(--sand);border-radius:20px;padding:40px 36px;text-align:center}
+  .selftest h2{font-size:clamp(1.5rem,3vw,2rem);margin:0 0 10px}
+  .selftest p{max-width:56ch;margin:0 auto 20px}
+  .selftest .btn{margin-top:4px}
+
+  /* om oss */
+  .about{padding:64px 0 24px}
+  .about .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  @media(max-width:760px){.about .grid{grid-template-columns:1fr;gap:24px}}
+  .about img{width:100%;height:100%;max-height:420px;object-fit:cover;border-radius:20px}
+  .about h2{font-size:clamp(1.7rem,3.3vw,2.2rem);margin:6px 0 14px}
+  .about p{margin:0 0 14px}
+
+  footer.site{margin-top:64px;background:var(--ink);color:#D9D2C4;padding:40px 24px}
+  footer.site .inner{max-width:1040px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:.85rem}
+  footer.site .brand{font-family:"Playfair Display",serif;font-size:1.2rem;color:#fff}
+  footer.site a{color:var(--gold-soft)}
+</style>
+</head>
+<body>
+
+<div class="demobar">Konceptförslag från <b>Head of Happiness</b> – en skiss på hur startsidan kan rymma både era 1:1-tjänster och kursen. Innehållet är exempel att vrida på.</div>
+
+<header class="site">
+  <span class="brand">Gårdsstyling</span>
+  <nav>
+    <a href="#hjalp">Så hjälper vi dig</a>
+    <a href="#om">Om oss</a>
+    <a href="#">Boka samtal</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <span class="eyebrow">Gårdar &amp; äldre hus</span>
+  <h1>Älskar du gamla hus? Vi hjälper dig lyckas med renoveringen.</h1>
+  <p class="lead">Vi är specialister på att planera och genomföra varsamma renoveringar av gårdar och äldre hus – så att ditt hus får behålla sin själ, utan dyra misstag och onödig stress.</p>
+  <div>
+    <a href="#hjalp" class="btn primary">Så hjälper vi dig</a>
+    <a href="#" class="btn ghost">Boka ett kostnadsfritt samtal</a>
+  </div>
+</section>
+
+<div class="hero-img"><img src="hero.jpg" alt="Renoverat äldre hus"></div>
+<p class="proofline">Erfarenhet från <b>ett hundratal renoveringar</b> · Markus &amp; Erika Forsbäck</p>
+
+<section class="paths" id="hjalp">
+  <div class="wrap">
+    <div class="intro">
+      <span class="eyebrow">Två vägar framåt</span>
+      <h2>Hur vill du ha hjälp?</h2>
+      <p>Oavsett om du vill lämna över ansvaret eller göra mer själv – vi möter dig där du är.</p>
+    </div>
+    <div class="cards">
+
+      <div class="pcard one">
+        <span class="kicker">Gör det med oss</span>
+        <h3>Personlig renovering &amp; styling</h3>
+        <p class="tagline">För dig som vill ha experterna vid din sida genom hela projektet.</p>
+        <ul>
+          <li>Vi tar helhetsansvar – från vision och planering till färdigt, inrett hem</li>
+          <li>Personlig rådgivning anpassad efter ditt hus och din budget</li>
+          <li>Trygg hand genom beslut, hantverkare och tidsplan</li>
+          <li>Du slipper känna dig ensam i de stora valen</li>
+        </ul>
+        <div class="cta"><a href="#" class="btn primary">Boka ett samtal</a></div>
+      </div>
+
+      <div class="pcard two">
+        <span class="kicker">Gör det med vår metod</span>
+        <h3>Renoveringshandboken</h3>
+        <p class="tagline">För dig som vill göra mer själv – med vårt stöd och vår metod.</p>
+        <ul>
+          <li>Hela vår metod i en kurs: planera, prioritera och leda din renovering</li>
+          <li>Bli en trygg beställare och projektledare för ditt eget hus</li>
+          <li>Arbetsbok, mallar och digitala träffar – i din egen takt</li>
+          <li>Professionell renoveringskunskap – tillgänglig för fler</li>
+        </ul>
+        <div class="cta"><a href="index.html" class="btn primary">Till kursen</a></div>
+      </div>
+
+    </div>
+
+    <div class="selftest">
+      <div class="inner">
+        <span class="eyebrow">Vet du inte var du ska börja?</span>
+        <h2>Gör vårt kostnadsfria självtest</h2>
+        <p>På några minuter får du en bild av hur väl förberedd du är inför din renovering – och vilket nästa steg som passar dig bäst.</p>
+        <a href="#" class="btn primary">Starta självtestet</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="om">
+  <div class="wrap">
+    <div class="grid">
+      <img src="kontoret.jpg" alt="Markus och Erika">
+      <div>
+        <span class="eyebrow">Om oss</span>
+        <h2>Vi har renoverat äldre hus i över ett decennium</h2>
+        <p>Gårdsstyling drivs av Markus och Erika Forsbäck. Genom ett hundratal renoveringar har vi sett vad som gör skillnaden mellan en renovering som blir tung och en som blir rolig – och vi har samlat den kunskapen i en tydlig metod.</p>
+        <p>Vårt löfte är enkelt: vi lär dig att lyckas med din renovering, och att göra ditt hus rättvisa. Oavsett om vi gör jobbet tillsammans eller du gör det själv med vår handbok.</p>
+        <a href="#hjalp" class="btn ghost">Se hur vi kan hjälpa dig</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="inner">
+    <span class="brand">Gårdsstyling</span>
+    <span>Renovering &amp; styling av gårdar och äldre hus · Markus &amp; Erika Forsbäck</span>
+  </div>
+</footer>
+
+</body>
+</html>

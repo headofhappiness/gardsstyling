@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gårdsstyling – skärpta texter till Kajabi-sidan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF8F2; --cream2:#F3EEE4; --paper:#FFFFFF;
+    --gold:#A8905A; --gold-soft:#CBBB8E; --gold-pale:#F4ECDC;
+    --sage:#9AA183; --sage-pale:#EBEEE4; --sage-dark:#6E7556;
+    --clay:#B07A5E; --clay-pale:#F5E9E0; --clay-dark:#8F563A;
+    --blue:#6F8794; --blue-pale:#E6ECEF;
+    --ink:#3C372E; --text:#5F584C; --line:#E7E0D2;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--text);
+    font-family:"Mulish",system-ui,sans-serif;line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto;padding:48px 24px 80px}
+  h1,h2,h3{font-family:"Playfair Display",Georgia,serif;color:var(--ink);font-weight:600;line-height:1.2}
+  .eyebrow{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+  header h1{font-size:clamp(2rem,4.5vw,2.8rem);color:var(--gold);margin:14px 0 10px}
+  header .sub{font-size:1.1rem;color:var(--text);max-width:60ch}
+  .meta{margin-top:18px;font-size:.85rem;color:var(--text)}
+  .draft{display:inline-block;margin-top:14px;background:rgba(168,144,90,.12);border:1px solid var(--gold-soft);
+    color:var(--ink);border-radius:6px;padding:8px 14px;font-size:.8rem}
+  .seen{display:block;margin-top:12px;background:var(--sage-pale);border:1px solid var(--sage);
+    color:var(--ink);border-radius:8px;padding:10px 16px;font-size:.85rem}
+  a{color:var(--gold)}
+
+  .legend{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 8px;font-size:.82rem;align-items:center}
+  .legend .lbl{color:var(--text)}
+  .tag{display:inline-block;font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;
+    padding:4px 11px;border-radius:999px;white-space:nowrap}
+  .tag.new{background:#E3EBD9;color:var(--sage-dark)}
+  .tag.keep{background:var(--gold-pale);color:var(--gold)}
+  .tag.sharp{background:var(--clay-pale);color:var(--clay-dark)}
+  .tag.simpl{background:var(--blue-pale);color:#3F5A68}
+
+  .block{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:24px 26px;margin:18px 0}
+  .block-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+  .block-head .where{font-family:"Playfair Display",serif;font-size:1.25rem;color:var(--ink)}
+  .copy{background:var(--cream2);border-left:4px solid var(--gold);border-radius:8px;padding:18px 20px;margin:0 0 14px}
+  .copy .clbl{display:block;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:10px}
+  .copy h4{font-family:"Playfair Display",serif;font-size:1.3rem;color:var(--ink);margin:0 0 8px;line-height:1.25}
+  .copy p{margin:0 0 10px}.copy p:last-child{margin:0}
+  .copy .btnrow{margin-top:12px}
+  .copy .btn{display:inline-block;background:var(--gold);color:#fff;border-radius:999px;padding:7px 18px;font-weight:700;font-size:.82rem;margin:4px 6px 0 0}
+  .copy .btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+  .note{font-size:.93rem;color:var(--text);margin:0}
+  .note b{color:var(--ink)}
+
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:0 0 4px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .compare .col{padding:16px 18px}
+  .compare .col.a{background:var(--clay-pale)}
+  .compare .col.b{background:#E3EBD9}
+  .compare h5{margin:0 0 8px;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-family:"Mulish",sans-serif}
+  .compare .a h5{color:var(--clay-dark)}.compare .b h5{color:var(--sage-dark)}
+  .compare p{margin:0;font-size:.93rem;color:var(--ink)}
+
+  .price2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 4px}
+  .pcard{border:1px solid var(--line);border-radius:10px;padding:18px 18px;background:var(--cream2)}
+  .pcard.vip{background:var(--gold-pale);border-color:var(--gold-soft)}
+  .pcard .pname{font-family:"Playfair Display",serif;font-size:1.15rem;color:var(--ink)}
+  .pcard .pprice{font-weight:700;color:var(--gold);margin:4px 0 8px}
+  .pcard ul{margin:0;padding-left:0;list-style:none}
+  .pcard li{position:relative;padding-left:20px;margin:6px 0;font-size:.9rem}
+  .pcard li::before{content:"✓";position:absolute;left:0;top:0;color:var(--sage-dark);font-weight:700}
+
+  ul.plain{margin:10px 0 0;padding-left:0;list-style:none}
+  ul.plain li{position:relative;padding-left:22px;margin:8px 0;font-size:.95rem}
+  ul.plain li::before{content:"";position:absolute;left:2px;top:11px;width:6px;height:6px;border-radius:50%;background:var(--sage)}
+  footer{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:.8rem;color:var(--text)}
+  @media(max-width:560px){.wrap{padding:32px 16px 60px}.block{padding:20px 18px}.compare,.price2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <span class="eyebrow">Head of Happiness · rådgivning inom Timbanken</span>
+  <h1>Skärpta texter till din Kajabi-sida</h1>
+  <p class="sub">Färdiga textförslag att lyfta rakt in – din sida är redan bra, så det här är skärpning och tydlighet, inte en ombyggnad.</p>
+  <div class="meta">11 december 2026 · för Erika Forsbäck, Gårdsstyling</div>
+  <div class="draft">Förslag att välja fritt ur – ta det som känns rätt, lämna resten.</div>
+  <div class="seen">Hör ihop med vår responssida. <a href="respons.html">← Tillbaka till responsen</a></div>
+</header>
+
+<div class="legend">
+  <span class="lbl">Taggar:</span>
+  <span class="tag new">Nytt</span><span class="tag sharp">Skärp</span><span class="tag simpl">Förenkla</span><span class="tag keep">Behåll</span>
+</div>
+
+<section class="block">
+  <div class="block-head"><span class="where">1 · Rubriken högst upp</span><span class="tag sharp">Skärp</span></div>
+  <div class="copy">
+    <span class="clbl">Förslag</span>
+    <h4>Renovera ditt äldre hus – från spretiga idéer till en plan du vågar följa.</h4>
+    <p>Renoveringshandboken är metoden vi byggt på ett hundratal renoveringar av gårdar och äldre hus. Du lär dig planera, prioritera och leda din renovering – och bli en trygg beställare, utan dyra misstag.</p>
+    <div class="btnrow"><span class="btn">Se kursen</span><span class="btn ghost">Boka ett kostnadsfritt samtal</span></div>
+  </div>
+  <p class="note"><b>Varför:</b> din nuvarande rubrik är bra. Det här lutar lite hårdare mot nischen (<em>äldre hus / gårdar</em>), mot transformationen (osäkerhet → plan) och mot beviset (ett hundratal renoveringar) redan i första andetaget.</p>
+</section>
+
+<section class="block">
+  <div class="block-head"><span class="where">2 · Före → Efter (ny sektion, högt upp)</span><span class="tag new">Nytt</span></div>
+  <div class="compare">
+    <div class="col a">
+      <h5>Före kursen</h5>
+      <p>Förväntansfull men överväldigad. Osäker på om ni gör rätt val, håller budgeten och orkar hela vägen – och en gnagande rädsla att göra misstag ni inte kan rätta till.</p>
+    </div>
+    <div class="col b">
+      <h5>Efter kursen</h5>
+      <p>Lugn, trygghet och kontroll. Ni vet nästa steg, känner er säkra i besluten och upplever renoveringen som rolig i stället för stressig – med stolthet över att se visionen bli verklighet.</p>
+    </div>
+  </div>
+  <p class="note"><b>Varför:</b> det här är rakt ur din egen worksheet, och det är den tydligaste bilden av vad kunden köper. En sådan kontrast högt upp säljer starkare än en punktlista.</p>
+</section>
+
+<section class="block">
+  <div class="block-head"><span class="where">3 · Metoden (de sex kapitlen)</span><span class="tag keep">Behåll</span></div>
+  <p class="note">Den här delen är redan tydlig och säljande – behåll den. Avslutningen "du bygger din egen Renoveringshandbok" är ett riktigt bra grepp; lyft den gärna ännu tydligare som <em>det du går därifrån med</em>.</p>
+</section>
+
+<section class="block">
+  <div class="block-head"><span class="where">4 · "För dig som / inte för alla"</span><span class="tag keep">Behåll</span></div>
+  <p class="note">Stark kvalificerare som både säljer och sållar – behåll som den är.</p>
+</section>
+
+<section class="block">
+  <div class="block-head"><span class="where">5 · Social proof (ny sektion)</span><span class="tag new">Nytt</span></div>
+  <p class="note" style="margin-bottom:12px"><b>Det här är det enskilt viktigaste som saknas idag.</b> Inga omdömen eller resultat syns på sidan – och för ett oprövat köp på 15 000 kr är det ofta just detta som avgör. Så här skulle vi bygga det:</p>
+  <ul class="plain">
+    <li><b>Kundcitat (3–6 st).</b> Börja med era 1:1-kunder – metoden är densamma. Samla in från de första kurs-/programdeltagarna så snart ni kan.</li>
+    <li><b>Före → efter-bilder</b> från era egna projekt (med kundens ok).</li>
+    <li>För varje citat: <b>vem</b> (t.ex. "Par i Sörmland, 1900-talsgård"), <b>utmaningen före</b>, och <b>resultatet efter</b>.</li>
+  </ul>
+  <div class="copy" style="margin-top:14px">
+    <span class="clbl">Mall för ett omdöme</span>
+    <p style="font-style:italic">"Vi hade köpt vårt hus men visste inte var vi skulle börja. Med metoden fick vi en plan vi faktiskt vågade följa – och slapp de dyra misstagen vi var så rädda för."</p>
+    <p style="margin:0">— Namn, hustyp/ort</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="block-head"><span class="where">6 · Prisblocket</span><span class="tag simpl">Förenkla</span></div>
+  <p class="note" style="margin-bottom:12px"><b>Problem idag:</b> de tre kolumnerna ser ut som tre olika paket, men två är <em>samma kurs</em> (direktbetalning vs delbetalning). Och "2 750 kr" stort överst kan läsas som att kursen kostar 2 750. Visa hellre <b>två</b> rutor:</p>
+  <div class="price2">
+    <div class="pcard">
+      <div class="pname">Renoveringshandboken</div>
+      <div class="pprice">14 980 kr <span style="color:var(--text);font-weight:400;font-size:.85rem">· eller 6 × 2 750 kr</span></div>
+      <ul>
+        <li>40+ lektioner genom hela renoveringen</li>
+        <li>Arbetsbok, mallar och verktyg</li>
+        <li>Digitala månadsträffar – diskussion &amp; frågestund</li>
+        <li>Livstids tillgång &amp; framtida uppdateringar</li>
+        <li>90 dagars trygghetsgaranti</li>
+      </ul>
+    </div>
+    <div class="pcard vip">
+      <div class="pname">VIP – med personlig vägledning</div>
+      <div class="pprice">22 480 kr</div>
+      <ul>
+        <li>Allt i Renoveringshandboken</li>
+        <li>Personligt uppstartsmöte med Erika</li>
+        <li>2 privata rådgivningsmöten med Erika</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note" style="margin-top:12px"><b>Varför:</b> en tydlig kurs + en tydlig uppgradering. Delbetalningen blir ett <em>betalsätt</em>, inte ett eget "paket". Och lägg in månadsträffarna i <b>båda</b> blocken (idag står de bara i det nedre).</p>
+</section>
+
+<section class="block">
+  <div class="block-head"><span class="where">7 · Garanti &amp; FAQ</span><span class="tag keep">Behåll</span></div>
+  <p class="note">90 dagars trygghetsgaranti och FAQ:n är bra och sänker tröskeln – behåll. Om ni går över till program med startdatum: lägg till frågan <em>"När startar nästa omgång?"</em> och skriv ut datum för brådska.</p>
+</section>
+
+<section class="block">
+  <div class="block-head"><span class="where">8 · Nischen genom hela texten</span><span class="tag sharp">Skärp</span></div>
+  <p class="note">Rubriken säger "äldre hus", men brödtexten glider ibland över i generell "renovering". Luta konsekvent mot <b>gårdar och äldre hus</b> – det är er styrka och det som skiljer er från vanliga renoverings- och homestylingkurser.</p>
+</section>
+
+<footer>
+  Head of Happiness – rådgivning inom Timbanken. Textförslag till säljsidan på gardsstyling.mykajabi.com, dec 2026. Förslag att ta ställning till tillsammans; priser och innehåll utgår från sidan som den såg ut vid genomläsningen.
+</footer>
+
+</div>
+</body>
+</html>
