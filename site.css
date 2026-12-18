@@ -226,10 +226,10 @@ footer ul{list-style:none;display:grid;gap:11px}
 .door .meta{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--gold-dark);margin-top:auto;padding-top:6px}
 .door.sage .meta{color:var(--sage-dark)}
 .door{overflow:hidden;border-top:0}
-.door-head{margin:calc(-1*clamp(28px,3.4vw,40px)) calc(-1*clamp(28px,3.4vw,40px)) 24px;padding:clamp(26px,3vw,34px) clamp(28px,3.4vw,40px);background:var(--gold)}
+.door-head{margin:calc(-1*clamp(28px,3.4vw,40px)) calc(-1*clamp(28px,3.4vw,40px)) 22px;padding:16px clamp(28px,3.4vw,40px) 15px;background:var(--gold)}
 .door.sage .door-head{background:var(--sage-dark)}
-.door-head .eyebrow{color:rgba(252,250,245,.85)}
-.door-head h2{color:var(--paper);margin:8px 0 0}
+.door-head .eyebrow{color:rgba(252,250,245,.82);font-size:.64rem}
+.door-head h2{color:var(--paper);margin:3px 0 0;font-size:clamp(1.3rem,2vw,1.55rem);line-height:1.25}
 .door .btn-row{margin-top:16px;align-items:center}
 
 /* Etikett på bilden */
