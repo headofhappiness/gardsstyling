@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Varför en ny struktur? – sajtmall för Gårdsstyling</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Mulish:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+  .issue{display:grid;grid-template-columns:56px 1fr;gap:18px;background:var(--paper);border-radius:16px;padding:26px 28px;margin-bottom:16px;border:1px solid var(--line)}
+  .issue .n{font-family:"Playfair Display",serif;font-size:2.2rem;line-height:1;color:var(--gold-soft)}
+  .issue h3{font-size:1.25rem;color:var(--ink);margin-bottom:8px}
+  .issue .ex{margin-top:10px;font-size:.92rem;background:var(--cream-2);border-radius:10px;padding:12px 16px}
+  .menu-demo{background:var(--paper);border-radius:16px;padding:26px 28px;border:1px solid var(--line)}
+  .menu-demo .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .menu-demo .item{font-size:.74rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--ink);padding:9px 14px;border-radius:8px;background:var(--cream-2)}
+  .menu-demo .item.cta{background:var(--gold);color:var(--paper)}
+  .menu-demo .item.cta.ghost{background:transparent;border:1px solid var(--gold);color:var(--gold-dark)}
+  .menu-demo .sub{margin:14px 0 0 0;padding-left:16px;border-left:2px solid var(--sage);font-size:.92rem}
+  .map{width:100%;border-collapse:collapse;background:var(--paper);border-radius:16px;overflow:hidden;font-size:.94rem}
+  .map th{background:var(--ink);color:var(--paper);text-align:left;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:14px 16px}
+  .map td{padding:13px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+  .map td:first-child{font-family:monospace;font-size:.88rem;color:var(--ink);white-space:nowrap}
+  .map tr.hidden td{background:#FBF6EC}
+  .tag{display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:20px;margin-left:6px;vertical-align:middle;font-family:"Mulish",sans-serif}
+  .tag.keep{background:var(--sage-pale);color:var(--sage-dark)}
+  .tag.hid{background:#F3E3D3;color:#9A6A3F}
+  .tableWrap{overflow-x:auto;border-radius:16px;box-shadow:0 14px 36px -30px rgba(64,59,50,.55)}
+  .pages{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+  .pages a{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px;text-decoration:none;color:var(--ink);font-weight:600;font-size:.95rem}
+  .pages a span{display:block;font-weight:400;font-size:.82rem;color:var(--text);margin-top:2px}
+  .pages a:hover{border-color:var(--gold)}
+</style>
+</head>
+<body>
+
+<div class="demobar">Sajtmall från <b>Head of Happiness</b> – den här sidan förklarar tankarna bakom mallen. <a href="hem.html">Till mallens startsida →</a></div>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="hem.html" class="brand"><img src="logo.png" alt="Gårdsstyling"></a>
+    <nav id="nav">
+      <ul>
+        <li><a href="tjanster.html">Personlig hjälp</a></li>
+        <li><a href="index.html">Renoveringshandboken</a></li>
+        <li><a href="inspiration.html">Inspiration</a></li>
+        <li><a href="om-oss.html">Om oss</a></li>
+        <li class="mobile-only"><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="kontakt.html" class="btn btn-ghost">Boka samtal</a>
+      <a href="https://sjalvtest.gardsstyling.se/" target="_blank" rel="noopener" class="btn btn-primary">Gör självtestet</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Meny"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <span class="eyebrow">Om sajtmallen</span>
+  <h1>Samma innehåll – i en tydligare ordning.</h1>
+  <p class="lead">Ert innehåll håller hög kvalitet. Det som kan göra sajten svår att orientera sig i är hur det är ordnat. Här går vi igenom vad vi såg, vad mallen gör annorlunda och hur ni kan bygga den i Wix.</p>
+</div>
+
+<!-- SUMMARY -->
+<section style="padding-top:clamp(20px,3vw,34px)">
+  <div class="wrap">
+    <div class="cards">
+      <div class="card"><span class="meta">1</span><h3>Innehållet är bra</h3><p>Tjänstesidorna är tydliga, priserna öppna och berättelsen om er stark. Den tekniska SEO:n är välskött.</p></div>
+      <div class="card"><span class="meta">2</span><h3>Ordningen gör det svårt att välja</h3><p>Erbjudandena står likvärdigt efter varandra, och det finns mycket text innan besökaren ser nästa steg.</p></div>
+      <div class="card gold"><span class="meta">3</span><h3>Mallen ordnar om</h3><p>Två tydliga vägar, färre dörrar och ett och samma nästa steg – byggt på era egna texter.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WORKS -->
+<section class="band-paper">
+  <div class="wrap narrow">
+    <span class="eyebrow">Det här fungerar redan</span>
+    <h2 class="plain">Mycket finns redan på plats</h2>
+    <ul class="checks">
+      <li><b>Tjänstesidorna för Renovering och Inredning</b> har allt en bra säljsida behöver: vem det passar, vad man får, hur ett typiskt uppdrag ser ut och vad det kostar.</li>
+      <li><b>Om oss</b> har en fin och trovärdig berättelse – jägmästare och ekonom möter marknadschef och inredare, och ni lever som ni lär.</li>
+      <li><b>Den tekniska SEO:n är välskött.</b> Titlar, beskrivningar, delningsbilder och sitemap finns på plats, och runt 40 sidor är indexerade i Google (22 sidor och 18 blogginlägg).</li>
+      <li><b>Menyn har en rimlig längd</b> – sju punkter – och självtestet är ett mycket bra första steg.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ISSUES -->
+<section>
+  <div class="wrap narrow">
+    <span class="eyebrow">Därför kan den upplevas rörig</span>
+    <h2 class="plain">Sex saker vi såg</h2>
+
+    <div class="issue"><div class="n">1</div><div>
+      <h3>Erbjudandena står likvärdigt efter varandra</h3>
+      <p>Renovering, Inredning och Renoveringshandboken ligger bredvid varandra i menyn och efter varandra på startsidan. Men egentligen är det två olika val: <b>att få hjälp av er</b> eller <b>att göra det själv</b>. Nu får besökaren själv lista ut vilken sorts kund hen är.</p>
+    </div></div>
+
+    <div class="issue"><div class="n">2</div><div>
+      <h3>Mycket text innan nästa steg</h3>
+      <p>Startsidan och tjänstesidorna berättar mycket – och det mesta är bra. Men besökaren behöver läsa länge innan det blir tydligt vad hen ska göra härnäst, och erbjudandena går inte att jämföra med en blick.</p>
+    </div></div>
+
+    <div class="issue"><div class="n">3</div><div>
+      <h3>Inspiration är en samlingssida för sex olika saker</h3>
+      <p>Självtest, masterclass, digitala event, blogg, galleri och nyhetsbrev ligger på samma sida utan tydlig ordning. Bilderna – det många kommer för – ligger längst ner, bakom en extra länk.</p>
+    </div></div>
+
+    <div class="issue"><div class="n">4</div><div>
+      <h3>Kursen leder ut från sajten</h3>
+      <p>Renoveringshandboken länkar vidare till Kajabi, där det just nu finns en intresselista men ingen köpknapp. Säljsidan kan i stället ligga hos er – Kajabi behövs bara för själva köpet och kursinnehållet.</p>
+    </div></div>
+
+    <div class="issue"><div class="n">5</div><div>
+      <h3>Samma knapp heter olika saker</h3>
+      <p>Samma handling – att boka ett första samtal – har flera olika knapptexter. Det gör att det ser ut som olika saker.</p>
+      <div class="ex">"Boka ett kostnadsfritt första samtal" · "Jag vill boka möte" · "Ja tack – boka möte" · "Boka kostnadsfri konsultation" · "Maila oss"</div>
+    </div></div>
+
+    <div class="issue"><div class="n">6</div><div>
+      <h3>Dolda sidor som Google fortfarande visar</h3>
+      <p>Sju sidor är publicerade men inte länkade från sajten. Besökarna hittar dem inte via menyn – men de ligger i sitemapen, så Google kan skicka folk dit.</p>
+      <div class="ex">Sidan <b>Snickerier</b> visar innehållet för "Styling inför försäljning". <b>/inredningstjänster</b> är en kopia av Inredningshjälp. Flera har äldre ton och uppgifter – till exempel att ni "främst tar uppdrag i Halland och Mälardalen", medan Kontakt säger hela Norden.</div>
+    </div></div>
+  </div>
+</section>
+
+<!-- WHAT THE TEMPLATE DOES -->
+<section class="band-cream2">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Det här gör mallen annorlunda</span>
+      <h2>Två vägar, färre dörrar</h2>
+    </div>
+    <div class="cards">
+      <div class="card"><h3>Två tydliga vägar</h3><p>Redan på startsidan: <b>Gör det med oss</b> eller <b>Gör det själv med vår metod</b>, sida vid sida. Besökaren väljer väg på några sekunder.</p></div>
+      <div class="card"><h3>Personlig hjälp samlad</h3><p>Renovering och Inredning samlas under Personlig hjälp – med en översikt som jämför dem och leder vidare.</p></div>
+      <div class="card"><h3>Kortare startsida</h3><p>Startsidan väcker intresse och visar vägen. Fördjupningen ligger ett klick bort, på respektive sida.</p></div>
+      <div class="card"><h3>Ett och samma nästa steg</h3><p>"Boka ett kostnadsfritt samtal" överallt – och självtestet för den som är osäker på vad hen behöver.</p></div>
+      <div class="card"><h3>Inspiration i ordning</h3><p>Bilderna först, sedan de kostnadsfria verktygen, bloggen och nyhetsbrevet.</p></div>
+      <div class="card gold"><h3>Kursen hos er</h3><p>Säljsidan för Renoveringshandboken ligger på er egen sajt. Knappen går till Kajabi – intresselistan nu, köplänken vid lansering.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section>
+  <div class="wrap narrow">
+    <span class="eyebrow">Den nya menyn</span>
+    <h2 class="plain">Fyra val och två knappar</h2>
+    <div class="menu-demo">
+      <div class="bar">
+        <span class="item">Personlig hjälp</span>
+        <span class="item">Renoveringshandboken</span>
+        <span class="item">Inspiration</span>
+        <span class="item">Om oss</span>
+        <span class="item cta ghost">Boka samtal</span>
+        <span class="item cta">Gör självtestet</span>
+      </div>
+      <div class="sub"><b>Under Personlig hjälp:</b> Översikt · Renoveringsplanering · Inredning &amp; stil · Vanliga frågor</div>
+      <div class="sub"><b>I sidfoten:</b> Bloggen · Kontakt · Bo hos oss</div>
+    </div>
+    <p class="small" style="margin-top:14px">I Wix blir Renovering och Inredning undermenyer till Personlig hjälp – adresserna ändras inte.</p>
+  </div>
+</section>
+
+<!-- SITEMAP -->
+<section class="band-paper">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Sidkarta</span>
+      <h2>Från nuvarande sidor till mallen</h2>
+      <p>Behåll adresserna där det går – då följer placeringarna i Google med. Rader i beige är sidor som är dolda idag.</p>
+    </div>
+    <div class="tableWrap">
+      <table class="map">
+        <thead><tr><th>Nuvarande adress</th><th>Sida i mallen</th><th>Förslag</th></tr></thead>
+        <tbody>
+          <tr><td>/</td><td><a href="hem.html">Startsida</a></td><td>Bygg om, behåll adressen <span class="tag keep">behåll</span></td></tr>
+          <tr class="hidden"><td>/tjanster</td><td><a href="tjanster.html">Personlig hjälp – översikt</a></td><td>Texten finns redan och är bra. Uppdatera och lägg den i menyn. <span class="tag hid">dold idag</span></td></tr>
+          <tr><td>/renoveringsplanering</td><td><a href="renoveringsplanering.html">Renoveringsplanering</a></td><td>Behåll adressen, nytt utseende <span class="tag keep">behåll</span></td></tr>
+          <tr><td>/inredningshjalp</td><td><a href="inredningshjalp.html">Inredning &amp; stil</a></td><td>Behåll adressen, nytt utseende <span class="tag keep">behåll</span></td></tr>
+          <tr><td>/renoveringshandboken</td><td><a href="index.html">Renoveringshandboken</a></td><td>Gör om till egen säljsida, knappen till Kajabi <span class="tag keep">behåll</span></td></tr>
+          <tr><td>/inspiration</td><td><a href="inspiration.html">Inspiration</a></td><td>Behåll, ny ordning med bilderna först <span class="tag keep">behåll</span></td></tr>
+          <tr><td>/galleri</td><td>Del av Inspiration</td><td>Behåll, länkas från Inspiration <span class="tag keep">behåll</span></td></tr>
+          <tr><td>/blogg + 18 inlägg</td><td><a href="blogg.html">Bloggen</a></td><td>Wix egen blogg – styla bara om den <span class="tag keep">behåll</span></td></tr>
+          <tr><td>/om</td><td><a href="om-oss.html">Om oss</a></td><td>Behåll adressen <span class="tag keep">behåll</span></td></tr>
+          <tr><td>/vanliga-fragor</td><td><a href="vanliga-fragor.html">Vanliga frågor</a></td><td>Behåll, uppdatera svaren <span class="tag keep">behåll</span></td></tr>
+          <tr><td>/kontakt</td><td><a href="kontakt.html">Kontakt</a></td><td>Behåll <span class="tag keep">behåll</span></td></tr>
+          <tr><td>/airbnb, /projects-8</td><td><a href="airbnb.html">Bo hos oss</a></td><td>Behåll, i sidfoten <span class="tag keep">behåll</span></td></tr>
+          <tr class="hidden"><td>/inredningstjänster</td><td>–</td><td>Kopia av Inredningshjälp. Avpublicera och omdirigera till /inredningshjalp. <span class="tag hid">dold idag</span></td></tr>
+          <tr class="hidden"><td>/inredningshjalp/snickerier</td><td>–</td><td>Visar fel innehåll. Avpublicera och omdirigera till /inredningshjalp. <span class="tag hid">dold idag</span></td></tr>
+          <tr class="hidden"><td>/tjanster-styling</td><td>–</td><td>Er beslutsfråga: lever tjänsten? Om inte – avpublicera och omdirigera till /tjanster. <span class="tag hid">dold idag</span></td></tr>
+          <tr class="hidden"><td>/inredningshjalp/antikt</td><td>Nämns under Inredning</td><td>Säljer ni antikt? Annars avpublicera och omdirigera till /inredningshjalp. <span class="tag hid">dold idag</span></td></tr>
+          <tr class="hidden"><td>/inredningshjalp/textilstudion</td><td>Nämns under Inredning</td><td>Som ovan – behåll om gardinerna är ett eget erbjudande. <span class="tag hid">dold idag</span></td></tr>
+          <tr class="hidden"><td>/book-online</td><td>–</td><td>Avpublicera om Wix-bokningen inte används. <span class="tag hid">dold idag</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- WIX GUIDE -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Så bygger ni den i Wix</span>
+      <h2>Åtta steg</h2>
+      <p>Mallen går inte att importera till Wix – den är gjord för att titta på och efterlikna. Struktur, rubriker, texter, färger och bilder finns att utgå från.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Bygg om – skapa inte nytt</h3><p>Ändra innehåll och utseende på sidorna ni redan har. Då behåller de adress och plats i Google.</p></div>
+      <div class="step"><h3>Sätt den nya menyn</h3><p>Personlig hjälp, Renoveringshandboken, Inspiration och Om oss – med Renovering och Inredning som undermenyer.</p></div>
+      <div class="step"><h3>Städa dolda sidor</h3><p>Avpublicera dubbletter och gamla sidor, och lägg omdirigeringar (301) i Wix SEO-inställningar.</p></div>
+      <div class="step"><h3>En knapptext</h3><p>"Boka ett kostnadsfritt samtal" på alla knappar som leder till samtal.</p></div>
+      <div class="step"><h3>Kursknappen till Kajabi</h3><p>Länka direkt till intresselistan nu, och byt till köplänken när kursen öppnar.</p></div>
+      <div class="step"><h3>Kolla SEO per sida</h3><p>Titel och beskrivning finns redan på de flesta – se till att de följer med och att inga sidor är dolda för sökmotorer av misstag.</p></div>
+      <div class="step"><h3>Testa i mobilen</h3><p>Wix har en egen mobilvy som behöver justeras för sig – de flesta besökare kommer därifrån.</p></div>
+      <div class="step"><h3>Ta det i etapper</h3><p>Börja med startsidan och Personlig hjälp. Resten kan följa i lugn takt.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DECISIONS -->
+<section class="band-sage-pale">
+  <div class="wrap narrow">
+    <span class="eyebrow">Att ta ställning till</span>
+    <h2 class="plain">Några beslut som är era</h2>
+    <ul class="checks">
+      <li><b>Styling inför försäljning, Textilstudion och Antikt</b> – ska de leva vidare som egna erbjudanden? I mallen ligger de inte i menyn, eftersom de redan är dolda idag. Gardiner, snickerier och antikt nämns under Inredning &amp; stil.</li>
+      <li><b>Stavningen av Marcus/Markus</b> – på nuvarande Om oss-sida står det Markus, i mallen Marcus. Välj en och använd den överallt.</li>
+      <li><b>Kursknappen</b> – intresselistan nu, och köplänken från Kajabi när kursen öppnar.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ALL PAGES -->
+<section>
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom:30px">
+      <span class="eyebrow">Sidorna i mallen</span>
+      <h2>Bläddra igenom</h2>
+    </div>
+    <div class="pages">
+      <a href="hem.html">Startsida<span>Två vägar</span></a>
+      <a href="tjanster.html">Personlig hjälp<span>Översikt</span></a>
+      <a href="renoveringsplanering.html">Renoveringsplanering<span>Tjänst</span></a>
+      <a href="inredningshjalp.html">Inredning &amp; stil<span>Tjänst</span></a>
+      <a href="index.html">Renoveringshandboken<span>Kursens säljsida</span></a>
+      <a href="inspiration.html">Inspiration<span>Bilder, verktyg, blogg</span></a>
+      <a href="blogg.html">Bloggen<span>Listsida</span></a>
+      <a href="om-oss.html">Om oss<span>Berättelsen</span></a>
+      <a href="vanliga-fragor.html">Vanliga frågor<span>Uppdaterade svar</span></a>
+      <a href="kontakt.html">Kontakt<span>Formulär och orter</span></a>
+      <a href="airbnb.html">Bo hos oss<span>Uthyrningshusen</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="draft-note">Sajtmall – texterna bygger på er nuvarande sajt men är förslag att justera. Bilderna är exempel.</div>
+    <div class="foot-grid">
+      <div><div class="fbrand">Gårdsstyling</div><p style="max-width:32ch">Vi hjälper dig som renoverar och inreder ett äldre hus.</p></div>
+      <div><h4>Personlig hjälp</h4><ul><li><a href="tjanster.html">Så kan vi hjälpa dig</a></li><li><a href="renoveringsplanering.html">Renoveringsplanering</a></li><li><a href="inredningshjalp.html">Inredning &amp; stil</a></li><li><a href="vanliga-fragor.html">Vanliga frågor</a></li></ul></div>
+      <div><h4>Gör det själv</h4><ul><li><a href="index.html">Renoveringshandboken</a></li><li><a href="https://sjalvtest.gardsstyling.se/" target="_blank" rel="noopener">Självtestet</a></li><li><a href="inspiration.html">Inspiration</a></li><li><a href="blogg.html">Bloggen</a></li></ul></div>
+      <div><h4>Gårdsstyling</h4><ul><li><a href="om-oss.html">Om oss</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="airbnb.html">Bo hos oss</a></li><li><a href="tel:0703393964">070-339 39 64</a></li><li><a href="mailto:info@gardsstyling.se">info@gardsstyling.se</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 Gårdsstyling i Sverige AB · Stjärnhov &amp; Halmstad</span><span>Sajtmall framtagen av Head of Happiness</span></div>
+  </div>
+</footer>
+<script>const h=document.getElementById('top');const s=()=>h.classList.toggle('scrolled',scrollY>10);s();addEventListener('scroll',s,{passive:true});document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));</script>
+</body>
+</html>

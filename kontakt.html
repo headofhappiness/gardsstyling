@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Kontakt – boka ett kostnadsfritt samtal – Gårdsstyling</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Mulish:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<div class="demobar">Sajtmall från <b>Head of Happiness</b> – förslag på hur hela gardsstyling.se kan byggas upp. <a href="struktur.html">Läs varför strukturen ser ut så här →</a></div>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="hem.html" class="brand"><img src="logo.png" alt="Gårdsstyling"></a>
+    <nav id="nav">
+      <ul>
+        <li><a href="tjanster.html">Personlig hjälp</a></li>
+        <li><a href="index.html">Renoveringshandboken</a></li>
+        <li><a href="inspiration.html">Inspiration</a></li>
+        <li><a href="om-oss.html">Om oss</a></li>
+        <li class="mobile-only"><a href="kontakt.html" class="active">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="kontakt.html" class="btn btn-ghost">Boka samtal</a>
+      <a href="https://sjalvtest.gardsstyling.se/" target="_blank" rel="noopener" class="btn btn-primary">Gör självtestet</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Meny"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section style="padding-top:clamp(44px,5vw,76px)">
+  <div class="wrap split" style="align-items:start">
+    <div>
+      <span class="eyebrow">Kontakt</span>
+      <h1 style="font-size:clamp(2.2rem,4.4vw,3.2rem);color:var(--ink);margin:16px 0 18px">Berätta om ditt hus.</h1>
+      <p style="font-size:1.12rem">Planerar du att renovera eller utveckla ditt hus? Vi bokar gärna in ett kostnadsfritt första samtal där vi får veta mer om ditt projekt och berättar hur vi kan hjälpa dig.</p>
+      <p>Hör av dig via formuläret, telefon eller e-post. Berätta gärna lite om huset och vad du behöver hjälp med.</p>
+      <div class="prices" style="margin-top:28px">
+        <div class="row"><span>Telefon</span><span><a href="tel:0703393964" style="text-decoration:none">070-339 39 64</a></span></div>
+        <div class="row"><span>E-post</span><span><a href="mailto:info@gardsstyling.se" style="text-decoration:none">info@gardsstyling.se</a></span></div>
+        <div class="row"><span>Svarstid</span><span>vanligtvis inom 24 timmar</span></div>
+      </div>
+      <p class="small" style="margin-top:22px">Varmt välkommen!<br><b style="color:var(--ink)">Erika Forsbäck</b>, vd och grundare</p>
+    </div>
+    <form class="form" onsubmit="event.preventDefault();this.innerHTML='<h3 style=&quot;color:var(--ink)&quot;>Tack!</h3><p>Det här är ett exempel – i Wix kopplas formuläret till er inkorg.</p>'">
+      <div class="two">
+        <div><label for="namn">Namn</label><input id="namn" required></div>
+        <div><label for="tel">Telefon</label><input id="tel" type="tel"></div>
+      </div>
+      <div><label for="epost">E-post</label><input id="epost" type="email" required></div>
+      <div><label for="vad">Vad gäller det?</label>
+        <select id="vad">
+          <option>Renoveringsplanering</option>
+          <option>Inredning &amp; stil</option>
+          <option>Renoveringshandboken</option>
+          <option>Vet inte riktigt än</option>
+        </select>
+      </div>
+      <div><label for="hus">Berätta om ditt hus</label><textarea id="hus" placeholder="Vilket hus, var ligger det och vad drömmer du om?"></textarea></div>
+      <button class="btn btn-primary" type="submit" style="justify-self:start">Boka ett kostnadsfritt samtal</button>
+      <p class="note">Vi återkommer vanligtvis inom 24 timmar.</p>
+    </form>
+  </div>
+</section>
+
+<section class="band-paper">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Här finns vi</span>
+      <h2>Sörmland, Halland – och hela Norden</h2>
+    </div>
+    <div class="cards">
+      <div class="card"><h3>Pungsunds Gård, Sörmland</h3><p>Här i Stjärnhov har Gårdsstyling sitt säte. Många kunder finns i närheten – Stockholm, Sörmland och Östergötland.</p></div>
+      <div class="card"><h3>Halmstad, Halland</h3><p>Här bor vi och härifrån utgår vi om dagarna. Halland, Skåne och Småland är viktiga områden för oss.</p></div>
+      <div class="card gold"><h3>Digitalt</h3><p>Mycket kan skötas på distans, och vi tar gärna uppdrag på andra orter. Vi reser också gärna för att besöka ditt hus.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="draft-note">Sajtmall – texterna bygger på er nuvarande sajt men är förslag att justera. Bilderna är exempel.</div>
+    <div class="foot-grid">
+      <div><div class="fbrand">Gårdsstyling</div><p style="max-width:32ch">Vi hjälper dig som renoverar och inreder ett äldre hus.</p></div>
+      <div><h4>Personlig hjälp</h4><ul><li><a href="tjanster.html">Så kan vi hjälpa dig</a></li><li><a href="renoveringsplanering.html">Renoveringsplanering</a></li><li><a href="inredningshjalp.html">Inredning &amp; stil</a></li><li><a href="vanliga-fragor.html">Vanliga frågor</a></li></ul></div>
+      <div><h4>Gör det själv</h4><ul><li><a href="index.html">Renoveringshandboken</a></li><li><a href="https://sjalvtest.gardsstyling.se/" target="_blank" rel="noopener">Självtestet</a></li><li><a href="inspiration.html">Inspiration</a></li><li><a href="blogg.html">Bloggen</a></li></ul></div>
+      <div><h4>Gårdsstyling</h4><ul><li><a href="om-oss.html">Om oss</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="airbnb.html">Bo hos oss</a></li><li><a href="tel:0703393964">070-339 39 64</a></li><li><a href="mailto:info@gardsstyling.se">info@gardsstyling.se</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 Gårdsstyling i Sverige AB · Stjärnhov &amp; Halmstad</span><span>Sajtmall framtagen av Head of Happiness</span></div>
+  </div>
+</footer>
+<script>const h=document.getElementById('top');const s=()=>h.classList.toggle('scrolled',scrollY>10);s();addEventListener('scroll',s,{passive:true});document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));</script>
+</body>
+</html>
