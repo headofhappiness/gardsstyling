@@ -226,7 +226,8 @@ footer ul{list-style:none;display:grid;gap:11px}
 
 /* Förtroenderad */
 .trust{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 0;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.trust span{padding:0 22px;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);border-right:1px solid var(--line)}
+[id]{scroll-margin-top:110px}
+.trust span{padding:0 16px;font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);border-right:1px solid var(--line)}
 .trust span:last-child{border-right:0}
 @media(max-width:700px){.trust span{border-right:0;width:100%;text-align:center}}
 
