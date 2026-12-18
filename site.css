@@ -237,6 +237,13 @@ footer ul{list-style:none;display:grid;gap:11px}
 .img-badge b{font-family:"Playfair Display",serif;font-weight:500;font-size:1.7rem;color:var(--ink);line-height:1.15}
 .img-badge em{font-style:normal;font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-dark)}
 
+/* Erbjudanden i kort */
+.offers{border-top:1px solid var(--line);margin:4px 0 20px}
+.offers .o{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.offers .o span:first-child{color:var(--ink);font-weight:600}
+.offers .o span:last-child{font-family:"Playfair Display",serif;color:var(--gold-dark);white-space:nowrap}
+.offers .o.main{background:var(--sand);margin:0 -14px;padding:11px 14px;border-radius:8px;border-bottom-color:transparent}
+
 /* Förtroenderad */
 .trust{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 0;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 [id]{scroll-margin-top:110px}
