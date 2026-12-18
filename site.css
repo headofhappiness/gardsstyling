@@ -247,6 +247,12 @@ footer ul{list-style:none;display:grid;gap:11px}
 .offers .o span:last-child{font-family:"Playfair Display",serif;color:var(--gold-dark);white-space:nowrap}
 .offers .o.main{background:var(--sand);margin:0 -14px;padding:11px 14px;border-radius:8px;border-bottom-color:transparent}
 
+/* Stjärnor och siffror i heron */
+.hero-proof{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin-top:24px;font-size:.92rem;color:var(--text)}
+.hero-proof .stars{color:var(--gold);letter-spacing:3px;font-size:1.05rem}
+.hero-proof b{color:var(--ink);font-weight:700}
+.hero-proof .dot{width:4px;height:4px;border-radius:50%;background:var(--gold-soft)}
+
 /* Förtroenderad */
 .trust{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 0;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 [id]{scroll-margin-top:110px}
