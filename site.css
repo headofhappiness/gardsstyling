@@ -224,6 +224,14 @@ footer ul{list-style:none;display:grid;gap:11px}
 .door.sage .meta,.door.sage .eyebrow{color:var(--sage-dark)}
 .door .btn-row{margin-top:16px;align-items:center}
 
+/* Etikett på bilden */
+.split .media{position:relative}
+.img-badge{position:absolute;left:22px;bottom:22px;background:rgba(252,250,245,.95);backdrop-filter:blur(6px);border-radius:14px;padding:16px 22px 15px;text-decoration:none;box-shadow:0 18px 40px -20px rgba(64,59,50,.6);display:flex;flex-direction:column;gap:2px;border-left:4px solid var(--sage-dark);transition:transform .2s}
+.img-badge:hover{transform:translateY(-2px)}
+.img-badge span{font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--sage-dark)}
+.img-badge b{font-family:"Playfair Display",serif;font-weight:500;font-size:1.7rem;color:var(--ink);line-height:1.15}
+.img-badge em{font-style:normal;font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-dark)}
+
 /* Förtroenderad */
 .trust{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 0;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 [id]{scroll-margin-top:110px}
