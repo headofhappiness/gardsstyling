@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>Kontakt – boka ett kostnadsfritt samtal – Gårdsstyling</title>
+<title>Boka ett kostnadsfritt samtal – Gårdsstyling</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Mulish:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -14,13 +14,14 @@
 
 <div class="demobar">Sajtmall från <b>Head of Happiness</b> – förslag på hur hela gardsstyling.se kan byggas upp. <a href="struktur.html">Läs varför strukturen ser ut så här →</a></div>
 
+<a class="announce" href="webbinarium.html"><b>Renoveringshandboken – nästa omgång startar 23 januari.</b> Gratis webbinarium 12 januari <span>Anmäl dig →</span></a>
 <header id="top">
   <div class="wrap nav">
-    <a href="hem.html" class="brand"><img src="logo.png" alt="Gårdsstyling"></a>
+    <a href="index.html" class="brand"><img src="logo.png" alt="Gårdsstyling"></a>
     <nav id="nav">
       <ul>
         <li><a href="tjanster.html">Personlig hjälp</a></li>
-        <li><a href="index.html">Renoveringshandboken</a></li>
+        <li><a href="renoveringshandboken.html">Renoveringshandboken</a></li>
         <li><a href="inspiration.html">Inspiration</a></li>
         <li><a href="om-oss.html">Om oss</a></li>
         <li class="mobile-only"><a href="kontakt.html" class="active">Kontakt</a></li>
@@ -37,10 +38,14 @@
 <section style="padding-top:clamp(44px,5vw,76px)">
   <div class="wrap split" style="align-items:start">
     <div>
-      <span class="eyebrow">Kontakt</span>
+      <span class="eyebrow">Boka ett kostnadsfritt samtal</span>
       <h1 style="font-size:clamp(2.2rem,4.4vw,3.2rem);color:var(--ink);margin:16px 0 18px">Berätta om ditt hus.</h1>
-      <p style="font-size:1.12rem">Planerar du att renovera eller utveckla ditt hus? Vi bokar gärna in ett kostnadsfritt första samtal där vi får veta mer om ditt projekt och berättar hur vi kan hjälpa dig.</p>
-      <p>Hör av dig via formuläret, telefon eller e-post. Berätta gärna lite om huset och vad du behöver hjälp med.</p>
+      <p style="font-size:1.12rem">Planerar du att renovera eller utveckla ditt hus? I ett kostnadsfritt första samtal får vi veta mer om ditt projekt – och du får veta hur vi kan hjälpa dig.</p>
+      <ul class="checks" style="margin-top:22px">
+        <li><b>Kostnadsfritt och utan förpliktelser</b> – per telefon eller video</li>
+        <li><b>Du får ett förslag</b> på hur vi rekommenderar att gå vidare, och vad det kostar</li>
+        <li><b>Passar personlig hjälp eller kursen bäst?</b> Det reder vi ut tillsammans</li>
+      </ul>
       <div class="prices" style="margin-top:28px">
         <div class="row"><span>Telefon</span><span><a href="tel:0703393964" style="text-decoration:none">070-339 39 64</a></span></div>
         <div class="row"><span>E-post</span><span><a href="mailto:info@gardsstyling.se" style="text-decoration:none">info@gardsstyling.se</a></span></div>
@@ -48,7 +53,15 @@
       </div>
       <p class="small" style="margin-top:22px">Varmt välkommen!<br><b style="color:var(--ink)">Erika Forsbäck</b>, vd och grundare</p>
     </div>
-    <form class="form" onsubmit="event.preventDefault();this.innerHTML='<h3 style=&quot;color:var(--ink)&quot;>Tack!</h3><p>Det här är ett exempel – i Wix kopplas formuläret till er inkorg.</p>'">
+    <form class="form" onsubmit="event.preventDefault();this.innerHTML='<h3 style=&quot;color:var(--ink)&quot;>Tack, samtalet är bokat!</h3><p>Det här är ett exempel – i Wix sköts bokningen av Wix Bookings, som skickar bekräftelse och påminnelse automatiskt.</p>'">
+      <h2 style="font-size:1.6rem;color:var(--ink)">1. Välj en tid som passar</h2>
+      <div class="slots" id="slots">
+        <div class="day"><h4>Måndag</h4><button type="button" class="slot">09.00</button><button type="button" class="slot">13.00</button><button type="button" class="slot">16.30</button></div>
+        <div class="day"><h4>Onsdag</h4><button type="button" class="slot">10.00</button><button type="button" class="slot">14.00</button><button type="button" class="slot">18.00</button></div>
+        <div class="day"><h4>Torsdag</h4><button type="button" class="slot">09.30</button><button type="button" class="slot">12.00</button><button type="button" class="slot">15.00</button></div>
+      </div>
+      <p class="chosen" id="chosen">Ingen tid vald än.</p>
+      <h2 style="font-size:1.6rem;color:var(--ink);margin-top:6px">2. Berätta lite om dig</h2>
       <div class="two">
         <div><label for="namn">Namn</label><input id="namn" required></div>
         <div><label for="tel">Telefon</label><input id="tel" type="tel"></div>
@@ -64,7 +77,7 @@
       </div>
       <div><label for="hus">Berätta om ditt hus</label><textarea id="hus" placeholder="Vilket hus, var ligger det och vad drömmer du om?"></textarea></div>
       <button class="btn btn-primary" type="submit" style="justify-self:start">Boka ett kostnadsfritt samtal</button>
-      <p class="note">Vi återkommer vanligtvis inom 24 timmar.</p>
+      <p class="note">Passar ingen tid? Ring 070-339 39 64 eller mejla info@gardsstyling.se så hittar vi en annan.</p>
     </form>
   </div>
 </section>
@@ -85,16 +98,17 @@
 
 <footer>
   <div class="wrap">
-    <div class="draft-note">Sajtmall – texterna bygger på er nuvarande sajt men är förslag att justera. Bilderna är exempel.</div>
+    <div class="draft-note">Sajtmall – tiderna är exempel. I Wix görs bokningen med Wix Bookings (ni har redan en bokningssida, /book-online), så att kunden själv väljer tid i er kalender.</div>
     <div class="foot-grid">
       <div><div class="fbrand">Gårdsstyling</div><p style="max-width:32ch">Vi hjälper dig som renoverar och inreder ett äldre hus.</p></div>
       <div><h4>Personlig hjälp</h4><ul><li><a href="tjanster.html">Så kan vi hjälpa dig</a></li><li><a href="renoveringsplanering.html">Renoveringsplanering</a></li><li><a href="inredningshjalp.html">Inredning &amp; stil</a></li><li><a href="vanliga-fragor.html">Vanliga frågor</a></li></ul></div>
-      <div><h4>Gör det själv</h4><ul><li><a href="index.html">Renoveringshandboken</a></li><li><a href="https://sjalvtest.gardsstyling.se/" target="_blank" rel="noopener">Självtestet</a></li><li><a href="inspiration.html">Inspiration</a></li><li><a href="blogg.html">Bloggen</a></li></ul></div>
+      <div><h4>Gör det själv</h4><ul><li><a href="renoveringshandboken.html">Renoveringshandboken</a></li><li><a href="webbinarium.html">Gratis webbinarium</a></li><li><a href="https://sjalvtest.gardsstyling.se/" target="_blank" rel="noopener">Självtestet</a></li><li><a href="inspiration.html">Inspiration</a></li><li><a href="blogg.html">Bloggen</a></li></ul></div>
       <div><h4>Gårdsstyling</h4><ul><li><a href="om-oss.html">Om oss</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="airbnb.html">Bo hos oss</a></li><li><a href="tel:0703393964">070-339 39 64</a></li><li><a href="mailto:info@gardsstyling.se">info@gardsstyling.se</a></li></ul></div>
     </div>
     <div class="foot-bottom"><span>© 2026 Gårdsstyling i Sverige AB · Stjärnhov &amp; Halmstad</span><span>Sajtmall framtagen av Head of Happiness</span></div>
   </div>
 </footer>
+<script>document.querySelectorAll('.slot').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.slot').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('chosen').textContent='Vald tid: '+b.closest('.day').querySelector('h4').textContent.toLowerCase()+' kl '+b.textContent;}));</script>
 <script>const h=document.getElementById('top');const s=()=>h.classList.toggle('scrolled',scrollY>10);s();addEventListener('scroll',s,{passive:true});document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));</script>
 </body>
 </html>
